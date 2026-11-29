@@ -813,6 +813,68 @@ La colaboración del Sprint 3 se evidencia con las estadísticas de GitHub de lo
 
 **Registro.** Por cada entrevista se anotan: tiempo empleado por tarea, errores, comentarios textuales relevantes y las valoraciones numéricas.
 
+### 5.3.2. Registro de Entrevistas
+
+Las entrevistas de validación se realizan con seis participantes, tres por cada segmento objetivo, siguiendo el guion de la sección 5.3.1. Cada participante interactúa con la Landing Page (https://pulsepower-website.onrender.com) y con la Web Application desplegada (https://pulsepower-webapp.vercel.app/sign-in) conectada al RESTful API, realizando las tareas asignadas a su segmento sin que el entrevistador guíe los clics. Las sesiones se graban con el consentimiento de cada participante y se consolidan en un único video. La primera sesión se realizó el 28 de noviembre de 2026; las tablas se completan a medida que se registran las demás.
+
+**Video de las entrevistas de validación (Microsoft Stream):** [upc-pre-202620-1asi0729-7737-sportplus-validation-sprint-3](URL_DEL_VIDEO)
+
+**Primer Segmento Objetivo - Usuarios con rutinas de entrenamiento o alta exigencia física (Deportistas)**
+
+| Campo | Entrevista 1 | Entrevista 2 | Entrevista 3 |
+|---|---|---|---|
+| **Captura** | _(pendiente)_ | _(pendiente)_ | _(pendiente)_ |
+| **Nombre** | Ysabel Santivañez | Enrique Escobar | [Nombre Apellido] |
+| **Edad** | 43 años | [XX] años | [XX] años |
+| **Distrito** | San Miguel | San Isidro | [Distrito] |
+| **Timing en el video** | 00:00 - 00:00 (00:00 minutos) | 00:00 - 00:00 (00:00 minutos) | 00:00 - 00:00 (00:00 minutos) |
+| **Enlace (inicio)** | [Ver entrevista 1](URL_DEL_VIDEO?t=0m00s) | [Ver entrevista 2](URL_DEL_VIDEO?t=0m00s) | [Ver entrevista 3](URL_DEL_VIDEO?t=0m00s) |
+
+**Resumen – Ysabel Santivañez**
+
+[Nombre], de [XX] años, [deporte/actividad] [frecuencia semanal], [cómo controla hoy su recuperación]. Ingresó desde la Landing Page y [comprendió / no comprendió] la propuesta de valor [comentario]. Completó el registro e inicio de sesión [sin dificultad / con dificultad en ...]. Al registrar su sesión de entrenamiento [observación]. En el registro de sueño [observación]. Al consultar el panel de recuperación [interpretó correctamente el nivel / tuvo dudas con ...]. Generó el reporte semanal [observación]. Valoró la facilidad de uso con un promedio de [X]/5 y destacó [lo que más le gustó]. Como mejora sugirió [sugerencia].
+
+**Resumen – Enrique Escobar**
+
+[...]
+
+**Resumen – [Nombre Apellido]**
+
+[...]
+
+**Segundo Segmento Objetivo - Personas que buscan mejorar su bienestar general y su calidad de sueño (Wellness Seeker)**
+
+| Campo | Entrevista 4 | Entrevista 5 | Entrevista 6 |
+|---|---|---|---|
+| **Captura** | _(pendiente)_ | <img src="../assets/images/validacion5.png" alt="Entrevista a Emma Solis"><br/> | _(pendiente)_ |
+| **Nombre** | César Santivañez | Emma Solis | [Nombre Apellido] |
+| **Edad** | 44 años | 75 años | [XX] años |
+| **Distrito** | San Isidro | San Miguel | [Distrito] |
+| **Timing en el video** | 00:00 - 00:00 (00:00 minutos) | 00:00 - 00:00 (00:00 minutos) | 00:00 - 00:00 (00:00 minutos) |
+| **Enlace (inicio)** | [Ver entrevista 4](URL_DEL_VIDEO?t=0m00s) | [Ver entrevista 5](URL_DEL_VIDEO?t=0m00s) | [Ver entrevista 6](URL_DEL_VIDEO?t=0m00s) |
+
+**Resumen – César Santivañez**
+
+[Nombre], de [XX] años, [ocupación / rutina], [cómo evalúa hoy su descanso; si usa alguna app o pulsera]. Ingresó desde la Landing Page y [comprendió / no comprendió] cómo la solución le ayudaría [comentario]. Completó el registro e inicio de sesión [observación]. Al registrar su sueño con las fases aproximadas [observación]. Completó el check-in diario de bienestar [observación sobre estrés y estado de ánimo]. Creó un hábito y registró su cumplimiento [observación]. Al consultar el resumen semanal [entendió / no entendió los indicadores]. Valoró la facilidad de uso con un promedio de [X]/5. Indicó que lo motivaría a registrar su sueño a diario [respuesta] y sugirió [mejora].
+
+**Resumen – Emma Solis**
+
+Emma Solis, de 75 años, busca mejorar su descanso y está acostumbrada a usar las aplicaciones de sus clínicas, en las que a menudo encuentra botones pequeños. Ingresó desde la Landing Page y comentó que la página le resultó más fácil de visualizar y de recorrer que esas aplicaciones. Al registrarse notó una demora al enviar el formulario, pero consideró el registro mucho más sencillo que el de las plataformas de clínicas, que le piden teléfono, DNI y verificaciones por celular y correo: valoró que el proceso vaya directo al objetivo que ella busca, dormir mejor. Registró su noche de sueño y completó el check-in diario de bienestar sin dificultad, y calificó la interfaz en general como amigable. En la tarea de crear un hábito interpretó al inicio la consigna como sus hábitos personales y no como la función de la aplicación; le tomó un tiempo encontrar la opción, pero logró crear su hábito. Al consultar el resumen semanal de sueño pidió que sea más específico por día: que indique en qué días durmió menos y en cuál durmió mejor. Valoró la facilidad de uso con un promedio de 4.8/5 y sugirió recibir recordatorios que le comenten cómo durmió cada día (por ejemplo, "has dormido mejor el martes").
+
+**Resumen – [Nombre Apellido]**
+
+[...]
+
+**Resumen de valoraciones (1 = muy difícil, 5 = muy fácil)**
+
+| Tarea | E1 | E2 | E3 | Promedio Deportistas | Tarea | E4 | E5 | E6 | Promedio Wellness |
+|---|:-:|:-:|:-:|:-:|---|:-:|:-:|:-:|:-:|
+| Registro e inicio de sesión | | | | | Registro e inicio de sesión | | 4 | | |
+| Registrar entrenamiento | | | | | Registrar sueño | | 5 | | |
+| Registrar sueño | | | | | Check-in de bienestar | | 5 | | |
+| Panel de recuperación | | | | | Crear y registrar hábito | | 5 | | |
+| Reporte semanal | | | | | Resumen semanal | | 5 | | |
+
 ### 5.3.3. Evaluaciones según heurísticas
 
 Se aplicará una evaluación heurística a la Web Application integrada usando las diez heurísticas de usabilidad de Jakob Nielsen. Cada hallazgo se registra con la tarea en que apareció, la heurística incumplida, su severidad (0 = no es problema, 1 = cosmético, 2 = menor, 3 = mayor, 4 = catastrófico) y la recomendación.

@@ -815,24 +815,20 @@ La colaboración del Sprint 3 se evidencia con las estadísticas de GitHub de lo
 
 ### 5.3.2. Registro de Entrevistas
 
-Las entrevistas de validación se realizaron el 28 y el 29 de noviembre de 2026 con participantes de ambos segmentos objetivo, siguiendo el guion de la sección 5.3.1. Cada participante interactuó con la Landing Page (https://pulsepower-website.onrender.com) y con la Web Application desplegada (https://pulsepower-webapp.vercel.app/sign-in) conectada al RESTful API, realizando las tareas asignadas a su segmento sin que el entrevistador guiara los clics. Las sesiones se grabaron con el consentimiento de cada participante y se consolidan en un único video.
+Las entrevistas de validación se realizaron el 28 y el 29 de noviembre de 2026 con cuatro participantes: tres del segmento Wellness Seeker y uno del segmento Deportistas. Dentro del plazo del sprint no fue posible concretar más sesiones del segmento Deportistas. Cada participante interactuó con la Landing Page (https://pulsepower-website.onrender.com) y con la Web Application desplegada (https://pulsepower-webapp.vercel.app/sign-in) conectada al RESTful API, realizando las tareas asignadas a su segmento sin que el entrevistador guiara los clics. Las sesiones se grabaron con el consentimiento de cada participante y se consolidaron en un único video.
 
-**Video de las entrevistas de validación (Microsoft Stream):** [upc-pre-202620-1asi0729-7737-sportplus-validation-sprint-3](URL_DEL_VIDEO)
+**Video de las entrevistas de validación (Microsoft Stream):** [upc-pre-202620-1asi0729-7737-sportplus-validation-sprint-3](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle)
 
 **Primer Segmento Objetivo - Usuarios con rutinas de entrenamiento o alta exigencia física (Deportistas)**
 
-| Campo | Entrevista 1 | Entrevista 2 |
-|---|---|---|
-| **Captura** | _(pendiente)_ | <img src="../assets/images/validacion2.png" alt="Entrevista a Enrique Escobar"><br/> |
-| **Nombre** | Ysabel Santivañez | Enrique Escobar |
-| **Edad** | 43 años | 35 años |
-| **Distrito** | San Miguel | San Isidro |
-| **Timing en el video** | 00:00 - 00:00 (00:00 minutos) | 00:00 - 00:00 (00:00 minutos) |
-| **Enlace (inicio)** | [Ver entrevista 1](URL_DEL_VIDEO?t=0m00s) | [Ver entrevista 2](URL_DEL_VIDEO?t=0m00s) |
-
-**Resumen – Ysabel Santivañez**
-
-_(pendiente)_
+| Campo | Entrevista 1 |
+|---|---|
+| **Captura** | <img src="../assets/images/validacion2.png" alt="Entrevista a Enrique Escobar"><br/> |
+| **Nombre** | Enrique Escobar |
+| **Edad** | 35 años |
+| **Distrito** | San Isidro |
+| **Timing en el video** | 00:00 - 05:55 (05:55 minutos) |
+| **Enlace (inicio)** | [Ver entrevista 1 (desde 00:00)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle) |
 
 **Resumen – Enrique Escobar**
 
@@ -841,14 +837,14 @@ Enrique Escobar, de 35 años, entrena entre tres y cuatro veces por semana, comb
 
 **Segundo Segmento Objetivo - Personas que buscan mejorar su bienestar general y su calidad de sueño (Wellness Seeker)**
 
-| Campo | Entrevista 3 | Entrevista 4 |
-|---|---|---|
-| **Captura** | <img src="../assets/images/validacion4.png" alt="Entrevista a César Santivañez"><br/> | <img src="../assets/images/validacion5.png" alt="Entrevista a Emma Solis"><br/> |
-| **Nombre** | César Santivañez | Emma Solis |
-| **Edad** | 44 años | 75 años |
-| **Distrito** | San Isidro | San Miguel |
-| **Timing en el video** | 00:00 - 00:00 (00:00 minutos) | 00:00 - 00:00 (00:00 minutos) |
-| **Enlace (inicio)** | [Ver entrevista 3](URL_DEL_VIDEO?t=0m00s) | [Ver entrevista 4](URL_DEL_VIDEO?t=0m00s) |
+| Campo | Entrevista 2 | Entrevista 3 | Entrevista 4 |
+|---|---|---|---|
+| **Captura** | <img src="../assets/images/validacion4.png" alt="Entrevista a César Santivañez"><br/> | <img src="../assets/images/validacion5.png" alt="Entrevista a Emma Solis"><br/> | <img src="../assets/images/validacion6.png" alt="Entrevista a Alonso Risco"><br/> |
+| **Nombre** | César Santivañez | Emma Solis | Alonso Risco |
+| **Edad** | 44 años | 75 años | 22 años |
+| **Distrito** | San Isidro | San Miguel | Magdalena del Mar |
+| **Timing en el video** | 05:55 - 11:47 (05:52 minutos) | 11:47 - 17:58 (06:11 minutos) | 17:58 - 24:43 (06:45 minutos) |
+| **Enlace (inicio)** | [Ver entrevista 2 (desde 05:55)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle) | [Ver entrevista 3 (desde 11:47)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle) | [Ver entrevista 4 (desde 17:58)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle) |
 
 **Resumen – César Santivañez**
 
@@ -859,15 +855,19 @@ César Santivañez, de 44 años, es subgerente en una empresa de consumo masivo,
 Emma Solis, de 75 años, busca mejorar su descanso y está acostumbrada a usar las aplicaciones de sus clínicas, en las que a menudo encuentra botones pequeños. Ingresó desde la Landing Page y comentó que la página le resultó más fácil de visualizar y de recorrer que esas aplicaciones. Al registrarse notó una demora al enviar el formulario, pero consideró el registro mucho más sencillo que el de las plataformas de clínicas, que le piden teléfono, DNI y verificaciones por celular y correo: valoró que el proceso vaya directo al objetivo que ella busca, dormir mejor. Registró su noche de sueño y completó el check-in diario de bienestar sin dificultad, y calificó la interfaz en general como amigable. En la tarea de crear un hábito interpretó al inicio la consigna como sus hábitos personales y no como la función de la aplicación; le tomó un tiempo encontrar la opción, pero logró crear su hábito. Al consultar el resumen semanal de sueño pidió que sea más específico por día: que indique en qué días durmió menos y en cuál durmió mejor. Valoró la facilidad de uso con un promedio de 4.8/5 y sugirió recibir recordatorios que le comenten cómo durmió cada día (por ejemplo, "has dormido mejor el martes").
 
 
+**Resumen – Alonso Risco**
+
+Alonso Risco, de 22 años, busca llevar un estilo de vida más saludable, dormir ocho horas completas y hacer seguimiento de la calidad de su sueño. Ingresó desde la Landing Page y le pareció interesante y completo el enfoque de la propuesta; destacó que los planes de membresía tengan un precio módico, a diferencia de otras aplicaciones con un muro de pago completo. Completó el registro e inicio de sesión sin dificultad. Al registrar su sueño se confundió con el formato de 24 horas y la aplicación guardó una noche de 19 horas sin advertirle que la duración no era realista. Completó el check-in diario de bienestar, creó un hábito y consultó el resumen semanal. Comentó que la tipografía de la plataforma le resultó pequeña y que el panel principal muestra mucho texto y poca interacción visual (imágenes o animaciones), lo que hizo que por momentos se perdiera al navegar. Valoró que la plataforma cubra lo que busca y sugirió aumentar el tamaño de la tipografía y hacer el panel principal más visual e intuitivo. Valoró la facilidad de uso con un promedio de 4.6/5.
+
 **Resumen de valoraciones (1 = muy difícil, 5 = muy fácil)**
 
-| Tarea | E1 | E2 | Promedio Deportistas | Tarea | E3 | E4 | Promedio Wellness |
-|---|:-:|:-:|:-:|---|:-:|:-:|:-:|
-| Registro e inicio de sesión | | 5 | | Registro e inicio de sesión | 5 | 4 | 4.5 |
-| Registrar entrenamiento | | — | | Registrar sueño | 5 | 5 | 5.0 |
-| Registrar sueño | | 5 | | Check-in de bienestar | 5 | 5 | 5.0 |
-| Panel de recuperación | | 5 | | Crear y registrar hábito | 4 | 5 | 4.5 |
-| Reporte semanal | | 5 | | Resumen semanal | 4 | 5 | 4.5 |
+| Tarea | E1 | Promedio Deportistas | Tarea | E2 | E3 | E4 | Promedio Wellness |
+|---|:-:|:-:|---|:-:|:-:|:-:|:-:|
+| Registro e inicio de sesión | 5 | 5.0 | Registro e inicio de sesión | 5 | 4 | 5 | 4.7 |
+| Registrar entrenamiento | — | — | Registrar sueño | 5 | 5 | 5 | 5.0 |
+| Registrar sueño | 5 | 5.0 | Check-in de bienestar | 5 | 5 | 5 | 5.0 |
+| Panel de recuperación | 5 | 5.0 | Crear y registrar hábito | 4 | 5 | 4 | 4.3 |
+| Reporte semanal | 5 | 5.0 | Resumen semanal | 4 | 5 | 4 | 4.3 |
 
 ### 5.3.3. Evaluaciones según heurísticas
 

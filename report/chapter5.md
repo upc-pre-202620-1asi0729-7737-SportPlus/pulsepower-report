@@ -815,65 +815,59 @@ La colaboración del Sprint 3 se evidencia con las estadísticas de GitHub de lo
 
 ### 5.3.2. Registro de Entrevistas
 
-Las entrevistas de validación se realizan con seis participantes, tres por cada segmento objetivo, siguiendo el guion de la sección 5.3.1. Cada participante interactúa con la Landing Page (https://pulsepower-website.onrender.com) y con la Web Application desplegada (https://pulsepower-webapp.vercel.app/sign-in) conectada al RESTful API, realizando las tareas asignadas a su segmento sin que el entrevistador guíe los clics. Las sesiones se graban con el consentimiento de cada participante y se consolidan en un único video. La primera sesión se realizó el 28 de noviembre de 2026; las tablas se completan a medida que se registran las demás.
+Las entrevistas de validación se realizaron el 28 y el 29 de noviembre de 2026 con participantes de ambos segmentos objetivo, siguiendo el guion de la sección 5.3.1. Cada participante interactuó con la Landing Page (https://pulsepower-website.onrender.com) y con la Web Application desplegada (https://pulsepower-webapp.vercel.app/sign-in) conectada al RESTful API, realizando las tareas asignadas a su segmento sin que el entrevistador guiara los clics. Las sesiones se grabaron con el consentimiento de cada participante y se consolidan en un único video.
 
 **Video de las entrevistas de validación (Microsoft Stream):** [upc-pre-202620-1asi0729-7737-sportplus-validation-sprint-3](URL_DEL_VIDEO)
 
 **Primer Segmento Objetivo - Usuarios con rutinas de entrenamiento o alta exigencia física (Deportistas)**
 
-| Campo | Entrevista 1 | Entrevista 2 | Entrevista 3 |
-|---|---|---|---|
-| **Captura** | _(pendiente)_ | _(pendiente)_ | _(pendiente)_ |
-| **Nombre** | Ysabel Santivañez | Enrique Escobar | [Nombre Apellido] |
-| **Edad** | 43 años | [XX] años | [XX] años |
-| **Distrito** | San Miguel | San Isidro | [Distrito] |
-| **Timing en el video** | 00:00 - 00:00 (00:00 minutos) | 00:00 - 00:00 (00:00 minutos) | 00:00 - 00:00 (00:00 minutos) |
-| **Enlace (inicio)** | [Ver entrevista 1](URL_DEL_VIDEO?t=0m00s) | [Ver entrevista 2](URL_DEL_VIDEO?t=0m00s) | [Ver entrevista 3](URL_DEL_VIDEO?t=0m00s) |
+| Campo | Entrevista 1 | Entrevista 2 |
+|---|---|---|
+| **Captura** | _(pendiente)_ | <img src="../assets/images/validacion2.png" alt="Entrevista a Enrique Escobar"><br/> |
+| **Nombre** | Ysabel Santivañez | Enrique Escobar |
+| **Edad** | 43 años | 35 años |
+| **Distrito** | San Miguel | San Isidro |
+| **Timing en el video** | 00:00 - 00:00 (00:00 minutos) | 00:00 - 00:00 (00:00 minutos) |
+| **Enlace (inicio)** | [Ver entrevista 1](URL_DEL_VIDEO?t=0m00s) | [Ver entrevista 2](URL_DEL_VIDEO?t=0m00s) |
 
 **Resumen – Ysabel Santivañez**
 
-[Nombre], de [XX] años, [deporte/actividad] [frecuencia semanal], [cómo controla hoy su recuperación]. Ingresó desde la Landing Page y [comprendió / no comprendió] la propuesta de valor [comentario]. Completó el registro e inicio de sesión [sin dificultad / con dificultad en ...]. Al registrar su sesión de entrenamiento [observación]. En el registro de sueño [observación]. Al consultar el panel de recuperación [interpretó correctamente el nivel / tuvo dudas con ...]. Generó el reporte semanal [observación]. Valoró la facilidad de uso con un promedio de [X]/5 y destacó [lo que más le gustó]. Como mejora sugirió [sugerencia].
+_(pendiente)_
 
 **Resumen – Enrique Escobar**
 
-[...]
+Enrique Escobar, de 35 años, entrena entre tres y cuatro veces por semana, combinando cardio con rutinas de pesas enfocadas principalmente en el tren superior. Ingresó desde la Landing Page y completó el registro e inicio de sesión. Al registrarse seleccionó por error el enfoque "Wellness Seeker" en lugar de "Athlete", por lo que la aplicación no le mostró la sección de entrenamiento: no era evidente que el enfoque elegido determina las secciones disponibles, y no pudo registrar su sesión de entrenamiento. Con ese enfoque registró su sueño, consultó la sección de recuperación e intentó generar el reporte semanal: le gustó que exista una sección dedicada a mostrar cómo le fue durante la semana, aunque el PDF no se generó porque el reporte requiere más registros de los que tenía. Calificó la plataforma como amigable e intuitiva y valoró que sea sencilla y tenga "lo justo y necesario", a diferencia de otras aplicaciones con demasiadas funciones que no termina usando. Sugirió que la sección de recuperación brinde información más detallada, apoyándose en el asistente de inteligencia artificial. No tiene inconveniente en pagar una suscripción, pero propuso un plan intermedio entre el básico y el premium. Valoró con 5/5 todas las tareas que realizó.
 
-**Resumen – [Nombre Apellido]**
-
-[...]
 
 **Segundo Segmento Objetivo - Personas que buscan mejorar su bienestar general y su calidad de sueño (Wellness Seeker)**
 
-| Campo | Entrevista 4 | Entrevista 5 | Entrevista 6 |
-|---|---|---|---|
-| **Captura** | _(pendiente)_ | <img src="../assets/images/validacion5.png" alt="Entrevista a Emma Solis"><br/> | _(pendiente)_ |
-| **Nombre** | César Santivañez | Emma Solis | [Nombre Apellido] |
-| **Edad** | 44 años | 75 años | [XX] años |
-| **Distrito** | San Isidro | San Miguel | [Distrito] |
-| **Timing en el video** | 00:00 - 00:00 (00:00 minutos) | 00:00 - 00:00 (00:00 minutos) | 00:00 - 00:00 (00:00 minutos) |
-| **Enlace (inicio)** | [Ver entrevista 4](URL_DEL_VIDEO?t=0m00s) | [Ver entrevista 5](URL_DEL_VIDEO?t=0m00s) | [Ver entrevista 6](URL_DEL_VIDEO?t=0m00s) |
+| Campo | Entrevista 3 | Entrevista 4 |
+|---|---|---|
+| **Captura** | <img src="../assets/images/validacion4.png" alt="Entrevista a César Santivañez"><br/> | <img src="../assets/images/validacion5.png" alt="Entrevista a Emma Solis"><br/> |
+| **Nombre** | César Santivañez | Emma Solis |
+| **Edad** | 44 años | 75 años |
+| **Distrito** | San Isidro | San Miguel |
+| **Timing en el video** | 00:00 - 00:00 (00:00 minutos) | 00:00 - 00:00 (00:00 minutos) |
+| **Enlace (inicio)** | [Ver entrevista 3](URL_DEL_VIDEO?t=0m00s) | [Ver entrevista 4](URL_DEL_VIDEO?t=0m00s) |
 
 **Resumen – César Santivañez**
 
-[Nombre], de [XX] años, [ocupación / rutina], [cómo evalúa hoy su descanso; si usa alguna app o pulsera]. Ingresó desde la Landing Page y [comprendió / no comprendió] cómo la solución le ayudaría [comentario]. Completó el registro e inicio de sesión [observación]. Al registrar su sueño con las fases aproximadas [observación]. Completó el check-in diario de bienestar [observación sobre estrés y estado de ánimo]. Creó un hábito y registró su cumplimiento [observación]. Al consultar el resumen semanal [entendió / no entendió los indicadores]. Valoró la facilidad de uso con un promedio de [X]/5. Indicó que lo motivaría a registrar su sueño a diario [respuesta] y sugirió [mejora].
+César Santivañez, de 44 años, es subgerente en una empresa de consumo masivo, busca mejorar la calidad de su sueño y utiliza actualmente la aplicación Sleep Cycle para monitorear su descanso. Ingresó desde la Landing Page y recorrió sus secciones. Completó el registro e inicio de sesión, aunque tuvo que esperar a que el servidor respondiera. Registró su noche de sueño, completó el check-in diario de bienestar, creó un hábito y consultó el resumen semanal. Calificó la plataforma como intuitiva y completa, y destacó que integre en un solo lugar funciones que en otras aplicaciones vienen por separado, cada una enfocada en un solo aspecto. Al compararla con Sleep Cycle, señaló como principal carencia la ausencia de una aplicación móvil disponible en Google Play y App Store. También le sorprendió que el acceso sea únicamente por suscripción y sugirió ofrecer un periodo de prueba para conocer la plataforma completa antes de pagar. Además, propuso que los reportes no dependan solo de la exportación manual en PDF, sino que el sistema los genere automáticamente y los envíe por correo cada cierto tiempo, como lo hace Sleep Cycle, e idealmente con sincronización con servicios externos de salud. Valoró la facilidad de uso con un promedio de 4.6/5.
 
 **Resumen – Emma Solis**
 
 Emma Solis, de 75 años, busca mejorar su descanso y está acostumbrada a usar las aplicaciones de sus clínicas, en las que a menudo encuentra botones pequeños. Ingresó desde la Landing Page y comentó que la página le resultó más fácil de visualizar y de recorrer que esas aplicaciones. Al registrarse notó una demora al enviar el formulario, pero consideró el registro mucho más sencillo que el de las plataformas de clínicas, que le piden teléfono, DNI y verificaciones por celular y correo: valoró que el proceso vaya directo al objetivo que ella busca, dormir mejor. Registró su noche de sueño y completó el check-in diario de bienestar sin dificultad, y calificó la interfaz en general como amigable. En la tarea de crear un hábito interpretó al inicio la consigna como sus hábitos personales y no como la función de la aplicación; le tomó un tiempo encontrar la opción, pero logró crear su hábito. Al consultar el resumen semanal de sueño pidió que sea más específico por día: que indique en qué días durmió menos y en cuál durmió mejor. Valoró la facilidad de uso con un promedio de 4.8/5 y sugirió recibir recordatorios que le comenten cómo durmió cada día (por ejemplo, "has dormido mejor el martes").
 
-**Resumen – [Nombre Apellido]**
-
-[...]
 
 **Resumen de valoraciones (1 = muy difícil, 5 = muy fácil)**
 
-| Tarea | E1 | E2 | E3 | Promedio Deportistas | Tarea | E4 | E5 | E6 | Promedio Wellness |
-|---|:-:|:-:|:-:|:-:|---|:-:|:-:|:-:|:-:|
-| Registro e inicio de sesión | | | | | Registro e inicio de sesión | | 4 | | |
-| Registrar entrenamiento | | | | | Registrar sueño | | 5 | | |
-| Registrar sueño | | | | | Check-in de bienestar | | 5 | | |
-| Panel de recuperación | | | | | Crear y registrar hábito | | 5 | | |
-| Reporte semanal | | | | | Resumen semanal | | 5 | | |
+| Tarea | E1 | E2 | Promedio Deportistas | Tarea | E3 | E4 | Promedio Wellness |
+|---|:-:|:-:|:-:|---|:-:|:-:|:-:|
+| Registro e inicio de sesión | | 5 | | Registro e inicio de sesión | 5 | 4 | 4.5 |
+| Registrar entrenamiento | | — | | Registrar sueño | 5 | 5 | 5.0 |
+| Registrar sueño | | 5 | | Check-in de bienestar | 5 | 5 | 5.0 |
+| Panel de recuperación | | 5 | | Crear y registrar hábito | 4 | 5 | 4.5 |
+| Reporte semanal | | 5 | | Resumen semanal | 4 | 5 | 4.5 |
 
 ### 5.3.3. Evaluaciones según heurísticas
 

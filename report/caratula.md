@@ -52,10 +52,6 @@ Proyecto: **PulsePower**
       <td style="padding: 8px; border: 1px solid #666; text-align: center;">U202322849</td>
       <td style="padding: 8px; border: 1px solid #666; text-align: center;">Viza Quispe, Marlon Packard</td>
     </tr>
-    <tr>
-      <td style="padding: 8px; border: 1px solid #666; text-align: center;">U202421631</td>
-      <td style="padding: 8px; border: 1px solid #666; text-align: center;">Osorio Ramírez, Eduardo Jesús</td>
-    </tr>
   </tbody>
 </table>
 </div>
@@ -119,6 +115,9 @@ Reporte:
 
 Web-App:
 ![commits-tb1.png](../assets/images/commits-tb1.png)
+
+AV2:
+![AV2.PNG](../assets/images/AV2.PNG)
 
 ## AV1 – Sprint Review (Semana 4)
 

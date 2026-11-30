@@ -34,15 +34,54 @@ Las entrevistas de validación del Sprint 3 (sección 5.3) mostraron que los ind
 
 La evaluación heurística (sección 5.3.3) identificó cinco problemas de usabilidad, dos de severidad mayor (cancelación de suscripción sin confirmación; ausencia de retroalimentación durante la sincronización) y tres de severidad menor o cosmética, que el equipo priorizará en el siguiente sprint.
 
+### 4. Cierre del ciclo con el Sprint 4: validación con usuarios reales
+
+En el **Sprint 4** —último sprint del ciclo de vida del proyecto— el equipo ejecutó seis entrevistas de validación con usuarios reales de ambos segmentos sobre la **Web Application desplegada y conectada al RESTful API** (tres del segmento Deportistas y tres del segmento Wellness Seekers), consolidadas en un único video publicado en Microsoft Stream. Adicionalmente, se incorporaron ajustes finales a la Landing Page: video del equipo embebido en la sección Overview, CTA de registro habilitado desde la sección de planes e idioma por defecto en inglés.
+
+Los participantes completaron los flujos principales —registro e inicio de sesión, registro de entrenamiento y sueño, check-in de bienestar, creación de hábitos, consulta del panel de recuperación y generación de reporte semanal— directamente sobre la aplicación desplegada, de modo que sus datos quedaron persistidos en la base de datos PostgreSQL del backend. Los detalles por participante, el resumen individual de cada sesión y la tabla de valoraciones de 1 a 5 por tarea se presentan en la sección 5.3.2. La facilidad de uso promedio fue **4.3/5 para el segmento Deportistas** y **4.6/5 para el segmento Wellness Seekers**.
+
+### 5. Contrastación final de los Hypothesis Statements
+
+Con la evidencia recolectada en las entrevistas del Sprint 4 se contrastaron los tres Hypothesis Statements planteados al inicio del proyecto:
+
+- **Hipótesis de comprensión fisiológica:** respaldada parcialmente. Los participantes interpretaron correctamente los indicadores de recuperación y bienestar presentados en el panel principal y en los resúmenes semanales. Sin embargo, los términos técnicos (HRV, frecuencia cardíaca en reposo) requieren una explicación en pantalla para usuarios sin conocimiento previo, hallazgo ya reportado en la evaluación heurística del Sprint 3.
+- **Hipótesis de personalización:** respaldada. Tanto los Deportistas como los Wellness Seekers destacaron que la plataforma ofrezca secciones diferenciadas según el enfoque elegido en el registro. No obstante, surge un riesgo detectado por un participante: la elección errónea del enfoque al registrarse oculta funcionalidades (por ejemplo, la sección de entrenamiento) sin que el usuario pueda darse cuenta fácilmente del impacto de su elección.
+- **Hipótesis de integración y seguimiento:** respaldada parcialmente. Los participantes valoraron positivamente que la Web Application integre entrenamiento, sueño, bienestar y recuperación en un solo lugar, en contraste con aplicaciones especializadas que usan actualmente (Sleep Cycle, entre otras). La integración con pulseras de salud y aplicaciones externas sigue siendo una oportunidad abierta: fue mencionada en dos de las seis entrevistas como la pieza que faltaría para adoptar PulsePower como su herramienta principal.
+
+### 6. Problemas detectados durante la validación
+
+Las seis sesiones permitieron identificar problemas de usabilidad adicionales a los de la evaluación heurística del Sprint 3:
+
+- **Tipografía pequeña y panel principal con poca jerarquía visual** (mencionado por tres participantes), lo que dificulta la lectura y la orientación inicial del usuario.
+- **Falta de resaltado de la opción activa o del hover en el menú lateral** (una participante), que impide distinguir con claridad en qué sección del producto se encuentra.
+- **Falta de validación de rangos realistas al registrar el sueño** (un participante), que permitió guardar una noche de diecinueve horas sin advertencia.
+- **Falta de confirmación explícita al enviar formularios de registro** (dos participantes), que se traduce en una pausa percibida como "no pasa nada" mientras el servidor responde.
+- **Ausencia de un periodo de prueba antes de la suscripción** (un participante), que es la práctica habitual de aplicaciones competidoras como Sleep Cycle.
+
+Estos problemas, junto con los cinco de la evaluación heurística, se trasladan al Roadmap de la siguiente sección.
+
 ## Recomendaciones (Roadmap)
 
-Considerando los avances alcanzados y las funcionalidades pendientes de implementación y validación, se proponen las siguientes líneas de acción para continuar el desarrollo de **PulsePower**:
+A partir de la contrastación final de hipótesis y de los problemas identificados en las entrevistas y la evaluación heurística, se proponen las siguientes líneas de acción para continuar el desarrollo de **PulsePower** tras el cierre académico del ciclo de vida:
 
-- **Validación con usuarios:** realizar pruebas de comprensión, usabilidad y utilidad percibida con representantes de ambos segmentos, contrastando los resultados con los criterios de éxito establecidos en Lean UX.
+**Prioridad alta (resuelve hallazgos de severidad mayor):**
 
-- **Integración de datos fisiológicos:** definir y probar el contrato con AIoTI, considerando autorización, sincronización, calidad de los datos y prevención de registros duplicados.
+- **Confirmación de acciones irreversibles:** añadir un diálogo de confirmación en la cancelación de la suscripción Pro, indicando la fecha de fin del periodo activo (hallazgo heurístico #3, severidad 3).
+- **Retroalimentación durante operaciones asíncronas:** mostrar un indicador de progreso durante la sincronización con la pulsera y un mensaje de error específico si falla (hallazgo heurístico #5, severidad 3); aplicar el mismo criterio al envío de formularios de registro.
+- **Prevención de errores de registro realista:** validar rangos (por ejemplo, duración de la noche de sueño) antes de persistir el registro en la base de datos.
 
-- **Evolución de la Web Application:** implementar progresivamente los módulos de entrenamiento, sueño, bienestar, recomendaciones, reportes y comunidad, priorizando las historias de usuario del Product Backlog.
+**Prioridad media (mejora la comprensión y adopción):**
+
+- **Tipografía y jerarquía visual del panel principal:** aumentar el tamaño base de la tipografía, equilibrar el texto con elementos visuales e introducir un sistema de spacing más generoso.
+- **Glosario contextual de términos fisiológicos:** incorporar tooltips o un enlace a un glosario breve junto a cada indicador técnico (HRV, frecuencia cardíaca en reposo).
+- **Resaltado del estado del menú lateral:** marcar la opción activa y el hover en la navegación lateral de la Web Application.
+- **Periodo de prueba antes de la suscripción:** ofrecer un periodo acotado sin pago para evaluar la plataforma completa, alineado con la práctica habitual del mercado.
+
+**Prioridad baja (expansión del producto):**
+
+- **Reportes automáticos recurrentes:** generar y enviar automáticamente los reportes semanales por correo, en lugar de depender de la exportación manual en PDF.
+- **Integración de datos fisiológicos con servicios externos:** definir y probar el contrato con AIoTI u otras plataformas de salud, considerando autorización, sincronización, calidad de los datos y prevención de registros duplicados.
+- **Aplicación móvil nativa:** evaluar una versión móvil publicada en Google Play y App Store para ampliar el alcance más allá de la Web Application responsive.
 
 - # Bibliografía
 <ul>
@@ -178,13 +217,15 @@ Considerando los avances alcanzados y las funcionalidades pendientes de implemen
 
 ## Anexo A. Videos de Exposiciones
 
-| Entrega | Título                                                                                                   | Enlace        |
-|--------|----------------------------------------------------------------------------------------------------------|---------------|
-| AV1 | Presentación de la propuesta de negocio, Lean UX Process y primera versión del Landing Page | https://lix.li/10vH1f |
-| TB1 | Presentación de la propuesta de negocio, Lean UX Process, Landing Page y primera versión del Web App | https://lix.li/69TWkm |
-| TF | Presentación del Sprint 3: RESTful API, integración con la Web Application y entrevistas de validación | https://lix.li/YjmIXF |
-| Video About-the-Product | Primera versión del video del producto PulsePower | https://youtu.be/PeENrbJvSIY |
-| Video About-the-Team | Primera versión del video del equipo SportPlus | https://lix.li/Zwgxei |
+| Entrega                 | Título                                                                                                                                                                       | Enlace                      |
+|-------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------|
+| AV1                     | Presentación de la propuesta de negocio, Lean UX Process y primera versión del Landing Page                                                                                  | https://lix.li/zRbaU        |
+| TB1                     | Presentación de la propuesta de negocio, Lean UX Process, Landing Page y primera versión del Web App                                                                         | https://lix.li/Yoc6V        |
+| AV2                     | Presentación del Sprint 3: RESTful API, integración con la Web Application y entrevistas de validación                                                                       | https://lix.li/HPwfl        |
+| TB2                     | Presentación del cierre del ciclo: Sprint 4, entrevistas de validación, contrastación de hipótesis y Roadmap                                                                 | https://lix.li/kUxwh |
+| Video About-the-Product | Versión Final del video del producto PulsePower                                                                                                                              | https://youtu.be/PeENrbJvSIY |
+| Video About-the-Team    | Versión Final del video del equipo SportPlus                                                                                                                                 | https://lix.li/Zwgxei       |
+| Video de Entrevistas de Validación | Registro consolidado de las seis sesiones de validación con usuarios reales de ambos segmentos sobre la Web Application desplegada                     | [Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle) |
 
 ## Anexo B. Repositorios del Proyecto
 

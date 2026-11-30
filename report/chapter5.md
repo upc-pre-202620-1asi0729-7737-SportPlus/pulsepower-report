@@ -56,8 +56,6 @@ Para mantener la legibilidad y calidad del código, todo el equipo aplicará nom
 - Backend (Spring Boot RESTful API): Se despliega en Render como Web Service a partir de un contenedor Docker (multi-stage build con Maven y JRE 27). Render construye y publica cada commit integrado en `main`; las credenciales de base de datos y el perfil `prod` se inyectan mediante variables de entorno.
 - Base de datos (PostgreSQL): Se provisiona en Render como base gestionada; el API recibe la cadena de conexión por variable de entorno `DB_URL` y ejecuta las migraciones de Flyway al iniciar.
 
-> **Resumen de la sección 5.1.** El equipo gestiona el código en GitHub con GitFlow (ramas `main`, `develop` y `feature/*`), Conventional Commits y guías de estilo por lenguaje. La Landing Page se publica en Render (Static Site), la Web Application en Vercel y el RESTful API en Render (contenedor Docker con base de datos PostgreSQL gestionada).
-
 ## 5.2 Landing Page, Services & Applications Implementation
 
 En esta sección se describe el proceso de implementación del producto PulsePower, incluyendo el desarrollo, pruebas, documentación y despliegue de la Landing Page. Para este avance se implementó la primera versión del Landing Page, orientada a presentar la propuesta de valor del sistema: "No puedes rendir más sin recuperarte mejor. Conócete primero."
@@ -108,8 +106,6 @@ A continuación se detalla la matriz de liderazgo y colaboración (LACX) para br
 #### 5.2.1.3 Sprint Backlog 1
 
 Se detalla el Sprint Backlog 1, con su respectivo tablero en Trello: https://trello.com/invite/b/6aaede0bb47af502ba9eb29d/ATTI6002400c8c79f6ddabb88999b2168b7a7AB82763/pulsepower
-
-**Sprint #**: Sprint 1
 
 El Sprint 1 incluye las seis primeras historias del Product Backlog (sección 3.3), cuya suma coincide con la velocity del Sprint (16 Story Points): US13 (5), US45 (3), US36 (2), US46 (1), TS04 (2) y US14 (3). Cada tarea se vincula con la historia del Product Backlog que atiende.
 
@@ -246,8 +242,6 @@ Durante el Sprint 1, el equipo utilizó GitHub como plataforma central de colabo
 ![Commits Report.jpg](../assets/images/Commits%20Report.jpg)
 
 Esta captura de pantalla muestra el gráfico de actividad de GitHub del repositorio `upc-pre-202620-1asi0729-7737-SportPlus`. En él se puede observar una alta concentración de trabajo en equipo durante el mes de septiembre, con múltiples contribuciones y commits registrados durante la consolidación del Sprint 1, reflejando el trabajo concurrente de los distintos líderes de aspecto y colaboradores en sus respectivas ramas.
-
-> **Resumen del Sprint 1.** Se entregó la Landing Page estática, responsive y bilingüe (6 historias, 16 Story Points), desplegada en Render (Static Site). La evidencia está en los 53 commits de la sección 5.2.1.4, la página publicada (5.2.1.5) y su despliegue (5.2.1.7).
 
 
 ### 5.2.2 Sprint 2
@@ -538,7 +532,6 @@ La siguiente tabla conecta, para cada integrante, las tareas del Sprint Backlog 
 * Captura de los commits realizados
 ![commits-tb1.png](../assets/images/commits-tb1.png)
 
-> **Resumen del Sprint 2.** Se completaron 15 de las 20 tareas (128 de 152 Story Points): una Web Application en Angular con los siete bounded contexts, desplegada en Vercel y conectada a una API simulada en Render. Las cinco tareas pendientes dependen del backend, de integraciones externas o de la Landing Page (5.2.2.3). Lo que es real y lo que es simulado se detalla por pantalla en la sección 5.2.2.5, y la evidencia de cada integrante en la sección 5.2.2.8.
 
 ### 5.2.3 Sprint 3
 
@@ -583,7 +576,7 @@ Para el Sprint 3 el liderazgo se mantiene por bounded context en continuidad con
 
 #### 5.2.3.3 Sprint Backlog 3
 
-Las historias del Sprint 3 se descomponen en tareas técnicas. El tablero del proyecto en Trello: (https://trello.com/invite/b/6af92dee72fc6b042349c8f1/ATTI0644eb6b6dc66aaab44c0dfb57f729dcE733B55B/pulsepower)
+Las historias del Sprint 3 se descomponen en tareas técnicas. El tablero del proyecto en Trello: https://trello.com/invite/b/6af92dee72fc6b042349c8f1/ATTI0644eb6b6dc66aaab44c0dfb57f729dcE733B55B/pulsepower
 
 ![trello-sprint3.png](../assets/images/trello-sprint3.png)
 
@@ -775,9 +768,119 @@ Todos los endpoints usan el prefijo `/api/v1`, JSON en camelCase e identificador
 
 La colaboración del Sprint 3 se evidencia con las estadísticas de GitHub de los repositorios del RESTful API, la Web Application y la Landing Page (**Insights → Contributors** y **Insights → Commits**), filtradas al período del sprint (2026-10-27 a 2026-11-13).
 
-![commits-sprint3.png](../assets/images/commits-sprint3.png)
+![AV2.PNG](../assets/images/AV2.PNG)
 
-> **Resumen del Sprint 3.** Se completaron 12 de las 13 tareas (36 de 44 Story Points): el RESTful API en Spring Boot con los siete bounded contexts desplegado en Render, la Web Application conectada al backend real y la Landing Page con CTA hacia la Web Application. La tarea pendiente (T44) requiere integración con plataformas de salud externas. La evidencia de cada integrante y los endpoints documentados se detallan en las secciones 5.2.3.4 y 5.2.3.6.
+### 5.2.4 Sprint 4
+
+En esta sección se detalla la evolución del proyecto durante el Sprint 4, el último sprint del ciclo de vida. Su alcance se concentra en dos frentes: (i) la ejecución de las entrevistas de validación con usuarios reales de ambos segmentos sobre la Web Application desplegada y conectada al RESTful API, y (ii) un conjunto breve de ajustes de experiencia de usuario en la Landing Page para incorporar el video del equipo y corregir dos hallazgos detectados en las sesiones de validación.
+
+#### 5.2.4.1 Sprint Planning 4
+
+En esta sección se describen los acuerdos, antecedentes y objetivos establecidos durante la reunión de planificación del Sprint 4.
+
+| Campo | Detalle |
+|:---|:---|
+| **Sprint #** | Sprint 4 |
+| **Date** | 2026-11-24 |
+| **Time** | 18:00 |
+| **Location** | Reunión virtual |
+| **Prepared By** | Martín Farro, Alexis Sebastián |
+| **Attendees (Planning Meeting)** | Martín Farro, Alexis Sebastián <br> Viza Quispe, Marlon Packard <br> Evangelista Ygnacio, Sergio Joaquin |
+| **Sprint 3 Review Summary** | En el Sprint 3 se implementó el RESTful API en Java 27 con Spring Boot 4.1.2 para los siete bounded contexts, con persistencia en PostgreSQL. Se desplegó en Render mediante Docker y se conectó la Web Application al backend real. La Landing Page quedó conectada a la Web Application a través de los botones de inicio de sesión y registro. Se completaron 12 de 13 tareas técnicas. Quedó pendiente la integración con plataformas de salud externas (US22, US23) por depender de servicios de terceros fuera del alcance académico. |
+| **Sprint 3 Retrospective Summary** | El equipo acordó cerrar el ciclo del proyecto priorizando la validación con usuarios reales sobre nuevas funcionalidades. Los hallazgos de la evaluación heurística del Sprint 3 (sección 5.3.3) se dividieron entre los que requieren rediseño de backend (no abordables en una semana) y los que podían resolverse en la Landing Page y la Web Application desplegadas. Las observaciones recurrentes de los usuarios se consolidarían como recomendaciones del Roadmap (sección de Conclusiones). |
+| **Sprint Goal** | Our focus is on completing the PulsePower lifecycle by running validation interviews with real users from both segments and incorporating the final UX adjustments detected during those sessions. We believe it delivers evidence that the deployed product solves the problems identified in Chapter II, and closes the project with a validated version of the Landing Page, the Web Application and the RESTful API. This will be confirmed when at least five validation sessions are recorded with users from both segments, their findings are documented in section 5.3.2, and the Landing Page reflects the final UX adjustments. |
+| **Value Proposition – Visitors** | Experiencia de ingreso directa desde la sección de planes de la Landing Page hacia el registro de la Web Application y presentación del equipo mediante video embebido. |
+| **Value Proposition – Users** | Producto validado con usuarios reales de ambos segmentos, con hallazgos documentados que orientan el Roadmap posterior. |
+| **Value Proposition – Developers** | Cierre documental del ciclo de vida: evidencia de validación, inventario final de despliegues y Roadmap de mejoras priorizadas. |
+| **Sprint Completion Criteria** | Al menos seis entrevistas de validación registradas en video (tres del segmento Deportistas y tres del segmento Wellness Seekers); resúmenes individuales redactados en la sección 5.3.2; Landing Page con video del equipo embebido y con CTA desde la sección de planes hacia el registro de la Web Application; idioma por defecto de la Landing Page establecido en inglés; informe actualizado con la sección 5.2.4, Registro de Versiones, Student Outcome y Collaboration Insights al día. |
+| **User Stories incluidas en el Sprint** | US15: Iniciar registro desde la Landing Page (2 SP, reforzada desde Sprint 3) <br> US36: Comparar los planes Basic y Pro (1 SP, ajuste de CTA) <br> US45: Cambiar idioma desde la Landing Page (1 SP, cambio de default a inglés) <br> + tareas de validación y cierre documental (T52 a T58) |
+| **Sprint 4 Velocity** | 12 Story Points |
+| **Sum of Story Points** | 12 Story Points |
+
+#### 5.2.4.2 Aspect Leaders and Collaborators
+
+El Sprint 4 fue breve y se organizó por frente de trabajo en lugar de por bounded context: validación con usuarios, ajustes de la Landing Page y cierre documental del informe. El liderazgo se concentró en los integrantes con tareas activas en la semana del sprint.
+
+| **Integrante** | **GitHub Username** | **Entrevistas de validación** | **Ajustes de Landing Page** | **Cierre documental del informe** | **Video de exposición TB2** |
+| :--- | :--- | :---: | :---: | :---: | :---: |
+| Evangelista Ygnacio, Sergio Joaquin | @Sergi9017 | L | C | L | L |
+| Viza Quispe, Marlon Packard | @V8Z5 | C | L | C | C |
+| Martín Farro, Alexis Sebastián | @axismf | C | C | C | C |
+| Carbajal Santivañez, Sebastian Aaron | — | — | — | — | — |
+| Osorio Ramírez, Eduardo Jesús | — | — | — | — | — |
+
+*(L = Leader, C = Collaborator, — = sin participación en este Sprint)*
+
+#### 5.2.4.3 Sprint Backlog 4
+
+El Sprint 4 descompone las User Stories reforzadas y las tareas de cierre en siete work-items. El tablero del proyecto en Trello: https://trello.com/invite/b/6af92dee72fc6b042349c8f1/ATTI0644eb6b6dc66aaab44c0dfb57f729dcE733B55B/pulsepower
+
+![sprint4backlog.PNG](../assets/images/sprint4backlog.PNG)
+
+| **Sprint #** | **Sprint 4** | | | | | |
+|:---|:---|:---|:---|:---|:---|:---|
+| **User Story** | | **Work-Item / Task** | | | | |
+| **Story Id** | **Story Title** | **Task Id** | **Task Title** | **Task Description** | **Estimation (Hours)** | **Status** |
+| US15 | Iniciar registro desde la Landing Page | T52 | Conectar botones de planes al registro de la Web App | Enlazar los CTA "Comenzar" de la sección de planes de la Landing Page al flujo de registro de la Web Application. | 2 | Done |
+| US45 | Cambiar idioma desde la Landing Page | T53 | Establecer inglés como idioma por defecto | Establecer el idioma de carga inicial de la Landing Page en inglés, manteniendo el selector ES/EN. | 1 | Done |
+| US36 | Comparar los planes Basic y Pro | T54 | Integrar video About-the-Team en la sección Overview | Embeber un preview del video About-the-Team con enlace a Microsoft Stream dentro de la sección Overview existente. | 3 | Done |
+| — | (actividad de cierre) | T55 | Realizar entrevistas de validación (Segmento Deportistas) | Ejecutar y grabar tres sesiones con usuarios del segmento Deportistas sobre la Web Application desplegada. | 6 | Done |
+| — | (actividad de cierre) | T56 | Realizar entrevistas de validación (Segmento Wellness Seekers) | Ejecutar y grabar tres sesiones con usuarios del segmento Wellness Seekers sobre la Web Application desplegada. | 6 | Done |
+| — | (actividad de cierre) | T57 | Consolidar video de entrevistas en Microsoft Stream | Editar el video único con las seis sesiones con sus timings y publicarlo en Microsoft Stream. | 2 | Done |
+| — | (actividad de cierre) | T58 | Documentar 5.3.2 Registro de Entrevistas | Redactar los resúmenes individuales, la tabla por participante y la tabla de valoraciones. | 3 | Done |
+
+#### 5.2.4.4 Development Evidence for Sprint Review
+
+El Sprint 4 concentra el desarrollo en el repositorio de la Landing Page y las actualizaciones documentales de las entrevistas de validación en el repositorio del informe. Los repositorios del RESTful API y la Web Application permanecieron estables respecto a la versión desplegada al final del Sprint 3, ya que los hallazgos de la validación se documentaron como recomendaciones del Roadmap y no se retrabajaron en el mismo sprint.
+
+**Landing Page — pulsepower-website (branch `main`)**
+
+| Repository | Branch | Commit Id | Commit Message | Committed by | Committed on |
+| :--- | :--- | :---: | :--- | :--- | :---: |
+| pulsepower-website | `main` | `b923774` | `feat(landing): add SportPlus team video preview and Stream link` | @V8Z5 | 2026-11-29 |
+| pulsepower-website | `main` | `f6347b4` | `fix(landing): move team video into existing overview section` | @V8Z5 | 2026-11-29 |
+| pulsepower-website | `main` | `9b48929` | `fix(landing): open registration from plans and default to English` | @V8Z5 | 2026-11-29 |
+
+**Informe — pulsepower-report (branch `feature/validation-interviews`, pendiente de merge a `main`)**
+
+Las actualizaciones del Capítulo V correspondientes a la documentación de las seis entrevistas de validación (sección 5.3.2) se consolidaron como trabajo del equipo durante la semana del Sprint 4; el detalle del contenido documentado se evidencia en la sección 5.3.2 de este informe.
+
+| Repository | Branch | Alcance del trabajo documental | Committed by | Committed on |
+| :--- | :--- | :--- | :--- | :---: |
+| pulsepower-report | `feature/validation-interviews` | Sección 5.3.2 Registro de Entrevistas: primera sesión documentada. | Equipo SportPlus | 2026-11-29 |
+| pulsepower-report | `feature/validation-interviews` | Sección 5.3.2: incorporación de las sesiones de los segmentos Deportistas y Wellness Seekers (Enrique Escobar, César Santivañez y Emma Solís). | Equipo SportPlus | 2026-11-29 |
+| pulsepower-report | `feature/validation-interviews` | Sección 5.3.2: cierre del registro con la sesión de Alonso Risco y enlace al video de Microsoft Stream. | Equipo SportPlus | 2026-11-29 |
+| pulsepower-report | `feature/validation-interviews` | Sección 5.3.2: incorporación de la sesión de Ysabel Santivañez y actualización de timings del video. | Equipo SportPlus | 2026-11-29 |
+| pulsepower-report | `feature/validation-interviews` | Nomenclatura del video de validación alineada con el Sprint 4. | Equipo SportPlus | 2026-11-29 |
+
+#### 5.2.4.5 Execution Evidence for Sprint Review
+
+Durante el Sprint 4 la Web Application y el RESTful API ejecutaron en producción las operaciones registradas por los seis participantes de las entrevistas de validación (registro, inicio de sesión, registro de entrenamiento y de sueño, check-in de bienestar, creación de hábitos, consulta del panel de recuperación y generación del reporte semanal). Los datos de cada sesión quedaron persistidos en la base de datos PostgreSQL del backend; ninguna sesión requirió intervención manual del equipo. La Landing Page, por su parte, incorporó dos cambios visibles: el video About-the-Team embebido en la sección Overview y el flujo de registro abierto directamente desde la sección de planes.
+
+Las capturas y los resúmenes individuales de las seis entrevistas se presentan en la sección 5.3.2.
+
+#### 5.2.4.6 Services Documentation Evidence for Sprint Review
+
+El Sprint 4 no introdujo nuevos endpoints ni cambios en el contrato del RESTful API. La documentación OpenAPI/Swagger expuesta al final del Sprint 3 continúa siendo la referencia vigente para los veintisiete endpoints de los siete bounded contexts. Los hallazgos de las entrevistas que implican modificaciones en el contrato del backend (por ejemplo, confirmación explícita al cancelar la suscripción Pro, validación de horas de sueño realistas o reportes automáticos enviados por correo) quedaron registrados como recomendaciones del Roadmap en las Conclusiones del informe.
+
+**Enlace vigente de la documentación OpenAPI (perfil `dev`):** `http://localhost:8080/swagger-ui.html` tras ejecutar el backend con `SPRING_PROFILES_ACTIVE=dev`.
+
+#### 5.2.4.7 Software Deployment Evidence for Sprint Review
+
+Al cierre del Sprint 4, las tres piezas de PulsePower permanecen desplegadas y en operación.
+
+| Producto | Proveedor | Despliegue | Estado | URL pública |
+| :--- | :--- | :--- | :--- | :--- |
+| Landing Page | Render (Static Site) | Build de `main` tras `b923774`, `f6347b4` y `9b48929` del Sprint 4. | Desplegada con video del equipo embebido y CTA actualizado hacia la Web Application. | https://pulsepower-website.onrender.com |
+| Web Application | Vercel | Sin cambios respecto al Sprint 3. | Desplegada y conectada al RESTful API en producción. | https://pulsepower-webapp.vercel.app/sign-in |
+| RESTful Web Services | Render (contenedor Docker) | Sin cambios respecto al Sprint 3. | Desplegado. `GET /actuator/health` → `{"status":"UP"}`. | https://pulsepower-backend.onrender.com/api/v1 |
+| Base de datos | PostgreSQL (Render managed DB) | Sin cambios respecto al Sprint 3. | Activa, con los registros de las seis sesiones de validación persistidos. | — (no se publica la cadena de conexión) |
+
+#### 5.2.4.8 Team Collaboration Insights during Sprint
+
+La colaboración del Sprint 4 se concentró en los repositorios `pulsepower-website` y `pulsepower-report`, con el tramo activo entre el 24 y el 29 de noviembre de 2026. Sergio Evangelista coordinó las entrevistas de validación con los seis participantes, consolidó el video único en Microsoft Stream y lideró el cierre documental del informe (sección 5.2.4 Sprint 4, sección 5.3.2 Registro de Entrevistas, actualización del Registro de Versiones, Student Outcome, Collaboration Insights y Conclusiones), así como la preparación del video de exposición TB2. Marlon Viza lideró los ajustes de la Landing Page (tres commits del 29/11 en `pulsepower-website`). Alexis Martín Farro colaboró en la revisión del informe y en la organización logística de las sesiones de validación. Sebastian Carbajal y Eduardo Osorio no registran aportes propios en los repositorios durante el Sprint 4.
+
+![sprint4evidence.PNG](../assets/images/sprint4evidence.PNG)
 
 ## 5.3. Validation Interviews
 

@@ -56,8 +56,6 @@ Para mantener la legibilidad y calidad del código, todo el equipo aplicará nom
 - Backend (Spring Boot RESTful API): Se despliega en Render como Web Service a partir de un contenedor Docker (multi-stage build con Maven y JRE 27). Render construye y publica cada commit integrado en `main`; las credenciales de base de datos y el perfil `prod` se inyectan mediante variables de entorno.
 - Base de datos (PostgreSQL): Se provisiona en Render como base gestionada; el API recibe la cadena de conexión por variable de entorno `DB_URL` y ejecuta las migraciones de Flyway al iniciar.
 
-> **Resumen de la sección 5.1.** El equipo gestiona el código en GitHub con GitFlow (ramas `main`, `develop` y `feature/*`), Conventional Commits y guías de estilo por lenguaje. La Landing Page se publica en Render (Static Site), la Web Application en Vercel y el RESTful API en Render (contenedor Docker con base de datos PostgreSQL gestionada).
-
 ## 5.2 Landing Page, Services & Applications Implementation
 
 En esta sección se describe el proceso de implementación del producto PulsePower, incluyendo el desarrollo, pruebas, documentación y despliegue de la Landing Page. Para este avance se implementó la primera versión del Landing Page, orientada a presentar la propuesta de valor del sistema: "No puedes rendir más sin recuperarte mejor. Conócete primero."
@@ -108,8 +106,6 @@ A continuación se detalla la matriz de liderazgo y colaboración (LACX) para br
 #### 5.2.1.3 Sprint Backlog 1
 
 Se detalla el Sprint Backlog 1, con su respectivo tablero en Trello: https://trello.com/invite/b/6aaede0bb47af502ba9eb29d/ATTI6002400c8c79f6ddabb88999b2168b7a7AB82763/pulsepower
-
-**Sprint #**: Sprint 1
 
 El Sprint 1 incluye las seis primeras historias del Product Backlog (sección 3.3), cuya suma coincide con la velocity del Sprint (16 Story Points): US13 (5), US45 (3), US36 (2), US46 (1), TS04 (2) y US14 (3). Cada tarea se vincula con la historia del Product Backlog que atiende.
 
@@ -246,8 +242,6 @@ Durante el Sprint 1, el equipo utilizó GitHub como plataforma central de colabo
 ![Commits Report.jpg](../assets/images/Commits%20Report.jpg)
 
 Esta captura de pantalla muestra el gráfico de actividad de GitHub del repositorio `upc-pre-202620-1asi0729-7737-SportPlus`. En él se puede observar una alta concentración de trabajo en equipo durante el mes de septiembre, con múltiples contribuciones y commits registrados durante la consolidación del Sprint 1, reflejando el trabajo concurrente de los distintos líderes de aspecto y colaboradores en sus respectivas ramas.
-
-> **Resumen del Sprint 1.** Se entregó la Landing Page estática, responsive y bilingüe (6 historias, 16 Story Points), desplegada en Render (Static Site). La evidencia está en los 53 commits de la sección 5.2.1.4, la página publicada (5.2.1.5) y su despliegue (5.2.1.7).
 
 
 ### 5.2.2 Sprint 2
@@ -538,7 +532,6 @@ La siguiente tabla conecta, para cada integrante, las tareas del Sprint Backlog 
 * Captura de los commits realizados
 ![commits-tb1.png](../assets/images/commits-tb1.png)
 
-> **Resumen del Sprint 2.** Se completaron 15 de las 20 tareas (128 de 152 Story Points): una Web Application en Angular con los siete bounded contexts, desplegada en Vercel y conectada a una API simulada en Render. Las cinco tareas pendientes dependen del backend, de integraciones externas o de la Landing Page (5.2.2.3). Lo que es real y lo que es simulado se detalla por pantalla en la sección 5.2.2.5, y la evidencia de cada integrante en la sección 5.2.2.8.
 
 ### 5.2.3 Sprint 3
 
@@ -583,7 +576,7 @@ Para el Sprint 3 el liderazgo se mantiene por bounded context en continuidad con
 
 #### 5.2.3.3 Sprint Backlog 3
 
-Las historias del Sprint 3 se descomponen en tareas técnicas. El tablero del proyecto en Trello: (https://trello.com/invite/b/6af92dee72fc6b042349c8f1/ATTI0644eb6b6dc66aaab44c0dfb57f729dcE733B55B/pulsepower)
+Las historias del Sprint 3 se descomponen en tareas técnicas. El tablero del proyecto en Trello: https://trello.com/invite/b/6af92dee72fc6b042349c8f1/ATTI0644eb6b6dc66aaab44c0dfb57f729dcE733B55B/pulsepower
 
 ![trello-sprint3.png](../assets/images/trello-sprint3.png)
 
@@ -775,9 +768,7 @@ Todos los endpoints usan el prefijo `/api/v1`, JSON en camelCase e identificador
 
 La colaboración del Sprint 3 se evidencia con las estadísticas de GitHub de los repositorios del RESTful API, la Web Application y la Landing Page (**Insights → Contributors** y **Insights → Commits**), filtradas al período del sprint (2026-10-27 a 2026-11-13).
 
-![commits-sprint3.png](../assets/images/commits-sprint3.png)
-
-> **Resumen del Sprint 3.** Se completaron 12 de las 13 tareas (36 de 44 Story Points): el RESTful API en Spring Boot con los siete bounded contexts desplegado en Render, la Web Application conectada al backend real y la Landing Page con CTA hacia la Web Application. La tarea pendiente (T44) requiere integración con plataformas de salud externas. La evidencia de cada integrante y los endpoints documentados se detallan en las secciones 5.2.3.4 y 5.2.3.6.
+![AV2.PNG](../assets/images/AV2.PNG)
 
 ### 5.2.4 Sprint 4
 
@@ -822,7 +813,9 @@ El Sprint 4 fue breve y se organizó por frente de trabajo en lugar de por bound
 
 #### 5.2.4.3 Sprint Backlog 4
 
-El Sprint 4 descompone las User Stories reforzadas y las tareas de cierre en siete work-items. El tablero del proyecto en Trello: (https://trello.com/invite/b/6af92dee72fc6b042349c8f1/ATTI0644eb6b6dc66aaab44c0dfb57f729dcE733B55B/pulsepower)
+El Sprint 4 descompone las User Stories reforzadas y las tareas de cierre en siete work-items. El tablero del proyecto en Trello: https://trello.com/invite/b/6af92dee72fc6b042349c8f1/ATTI0644eb6b6dc66aaab44c0dfb57f729dcE733B55B/pulsepower
+
+![sprint4backlog.PNG](../assets/images/sprint4backlog.PNG)
 
 | **Sprint #** | **Sprint 4** | | | | | |
 |:---|:---|:---|:---|:---|:---|:---|
@@ -887,7 +880,6 @@ Al cierre del Sprint 4, las tres piezas de PulsePower permanecen desplegadas y e
 
 La colaboración del Sprint 4 se concentró en los repositorios `pulsepower-website` y `pulsepower-report`, con el tramo activo entre el 24 y el 29 de noviembre de 2026. Sergio Evangelista coordinó las entrevistas de validación con los seis participantes, consolidó el video único en Microsoft Stream y lideró el cierre documental del informe (sección 5.2.4 Sprint 4, sección 5.3.2 Registro de Entrevistas, actualización del Registro de Versiones, Student Outcome, Collaboration Insights y Conclusiones), así como la preparación del video de exposición TB2. Marlon Viza lideró los ajustes de la Landing Page (tres commits del 29/11 en `pulsepower-website`). Alexis Martín Farro colaboró en la revisión del informe y en la organización logística de las sesiones de validación. Sebastian Carbajal y Eduardo Osorio no registran aportes propios en los repositorios durante el Sprint 4.
 
-> **Resumen del Sprint 4.** Se completaron las 7 tareas planificadas (12 de 12 Story Points): seis entrevistas de validación registradas y documentadas en la sección 5.3.2, video único consolidado en Microsoft Stream, Landing Page con video del equipo embebido, CTA de registro habilitado desde la sección de planes e idioma por defecto en inglés. Los hallazgos de validación que no se abordaron dentro del sprint se trasladan al Roadmap en la sección de Conclusiones.
 
 ## 5.3. Validation Interviews
 

@@ -1,89 +1,87 @@
 # Conclusiones
 
-Al finalizar la primera etapa de investigación, especificación de requerimientos, diseño del producto e implementación de la presencia digital de **PulsePower**, el equipo **SportPlus** ha establecido una serie de conclusiones relacionadas con la problemática identificada, los supuestos formulados bajo el enfoque **Lean UX** y los avances alcanzados mediante el desarrollo ágil basado en **Sprints**.
+Al cierre del ciclo de vida de **PulsePower**, que comprende la investigación, la especificación de requerimientos, el diseño del producto, la implementación en cuatro sprints y la validación con usuarios reales, el equipo **SportPlus** establece las siguientes conclusiones. Se contrastan los Problem Statements, los supuestos y los siete Hypothesis Statements formulados bajo el enfoque **Lean UX** con los resultados obtenidos en la validación.
 
 ### 1. Contrastación de Problem Statements y supuestos (Assumptions)
 
-Inicialmente, se identificó como problemática la dificultad que presentan los deportistas y las personas interesadas en mejorar su bienestar para interpretar conjuntamente los indicadores de esfuerzo, sueño y recuperación. Esta situación puede llevarlos a organizar sus actividades y descansos principalmente mediante percepciones subjetivas, sin comprender completamente la información proporcionada por sus dispositivos.
+Inicialmente, se identificó como problemática la dificultad que presentan los deportistas y las personas interesadas en mejorar su bienestar para interpretar conjuntamente los indicadores de esfuerzo, sueño y recuperación. Esta situación puede llevarlos a organizar sus actividades y descansos principalmente mediante percepciones subjetivas.
 
-A partir del **Needfinding** y las entrevistas realizadas a representantes de ambos segmentos objetivo, se identificó la necesidad de contar con explicaciones claras y contextualizadas que permitan relacionar los datos fisiológicos con las rutinas diarias. Los hallazgos respaldan el problema que **PulsePower** busca abordar y orientan su propuesta hacia la interpretación personalizada de la información, en lugar de limitarse a presentar métricas aisladas.
+El **Needfinding** del Capítulo II respaldó el problema y la necesidad de explicaciones claras y contextualizadas. La validación de la sección 5.3 aportó evidencia adicional sobre los supuestos:
 
-Asimismo, se reconoció que los dos segmentos tienen necesidades diferentes: los deportistas priorizan la planificación del esfuerzo y la recuperación, mientras que los usuarios enfocados en el bienestar buscan comprender sus hábitos de descanso y su estado cotidiano. Por ello, la personalización constituye un elemento central de la solución.
+- **Integración en un solo lugar:** se confirma. César Santivañez (E4), usuario de Sleep Cycle, destacó que PulsePower reúna funciones que en otras aplicaciones están separadas, y Enrique Escobar (E2) valoró que la aplicación tenga "lo justo y necesario".
+- **Diferencias entre segmentos:** se confirman. Los Deportistas recorrieron entrenamiento, sueño, recuperación y reporte; los Wellness Seekers, sueño, check-in, hábitos y resumen. Ambos grupos valoraron que cada enfoque organice secciones propias (E3).
+- **Lenguaje sencillo para Wellness Seekers:** se confirma parcialmente. Los Wellness Seekers completaron 15 de 15 tareas, pero pidieron más detalle diario en el resumen semanal (E5) y una interfaz más visual (E6).
+- **Disposición a pagar una suscripción:** sin evidencia concluyente. Hubo valoración del precio accesible (E1, E6), interés condicionado a un plan intermedio (E2) y a un periodo de prueba (E4).
 
-### 2. Contrastación de hipótesis (Hypothesis Statements)
+El criterio de éxito del Problem Statement (al menos el 70 % de los participantes de un piloto de cuatro semanas interpreta correctamente los indicadores, y al menos el 60 % consulta la plataforma tres días distintos en la última semana) **no se midió**. Las entrevistas fueron sesiones únicas de 20 a 30 minutos y no un piloto. Por ello, el criterio se mantiene sin ajustes como meta del piloto propuesto en el Roadmap.
 
-- **Hipótesis de comprensión fisiológica:** Se planteó que presentar indicadores de sueño, esfuerzo y recuperación de manera centralizada y comprensible permitirá reducir la incertidumbre del usuario sobre su estado físico. La investigación inicial respalda la necesidad de esta funcionalidad, aunque su efectividad deberá comprobarse mediante pruebas de comprensión con usuarios.
+### 2. Implementación del producto por sprint
 
-- **Hipótesis de personalización:** Se estableció que incorporar los objetivos, hábitos y preferencias durante la configuración inicial permitirá generar recomendaciones más contextualizadas. Esta hipótesis orientó el diseño de los perfiles y las funcionalidades de entrenamiento y bienestar, quedando pendiente su validación mediante el uso real de la plataforma.
+- **Sprint 1:** se implementó y desplegó la **Landing Page** responsive, con la propuesta de valor, los beneficios por segmento, los planes y el cambio de idioma ES/EN. También se establecieron GitFlow, Conventional Commits y las guías de estilo de código.
+- **Sprint 2:** se implementó la primera versión de la **Web Application** en Angular con los siete bounded contexts (IAM, Training, Sleep, Wellness, Community, Physiology y Reports). Consumía una API simulada desplegada en Render.
+- **Sprint 3:** se implementó el **RESTful API** en Java 27 con Spring Boot 4.1.2 y persistencia en PostgreSQL para los siete bounded contexts. Se documentó con OpenAPI, se desplegó en Render mediante Docker y se conectó la Web Application al backend real. Se integró además un asistente de IA (Gemini) que interpreta los registros del usuario y genera rutinas de entrenamiento. Quedó pendiente la importación desde Apple Health y Google Fit (US22, US23).
+- **Sprint 4:** se completaron los ajustes finales de la Landing Page: video del equipo embebido, CTA de los planes hacia el registro, inglés por defecto y URLs de la Web Application en producción. También se realizó el cierre documental del informe.
+- **Validación (sección 5.3):** el incremento del Sprint 3 se validó con seis usuarios reales, tres por segmento, en sesiones ejecutadas el 28 y el 29 de noviembre de 2026.
 
-- **Hipótesis de integración y seguimiento:** Se consideró que la sincronización de una pulsera compatible, junto con la visualización de tendencias y reportes, facilitará el seguimiento continuo del usuario. Para contrastarla, será necesario evaluar la confiabilidad de la sincronización, la frecuencia de consulta y la utilidad percibida de las recomendaciones durante futuras pruebas.
+### 3. Resultados de la validación
 
-### 3. Cumplimiento de los objetivos de diseño y avances de implementación
+- **Facilidad de uso:** 4.7/5 en ambos segmentos. El promedio por participante es 4.67 en Deportistas (4.0, 5.0 y 5.0) y 4.67 en Wellness Seekers (4.6, 4.8 y 4.6).
+- **Tareas completadas:** 13 de 15 en Deportistas y 15 de 15 en Wellness Seekers. Las dos tareas no completadas corresponden a E2 y se originan en la elección errónea del enfoque al registrarse y en el historial mínimo que exige el reporte semanal.
+- **Problemas identificados:** la evaluación de la sección 5.3.3 registra catorce problemas. Cuatro son de severidad 3:
+    - enfoque que oculta secciones;
+    - duración de sueño no realista;
+    - cancelación de la suscripción Pro sin confirmación;
+    - sincronización con la pulsera sin retroalimentación.
+- **Alcance de la evidencia:** por el tamaño de la muestra (n = 3 por segmento), estos resultados se interpretan como indicios cualitativos.
 
-Durante el desarrollo del proyecto, se definió la identidad visual de **PulsePower** y se elaboraron la arquitectura de información, los wireframes, los mock-ups y los diagramas de navegación de la **Landing Page** y la aplicación web. Estos entregables permitieron representar la experiencia propuesta para ambos segmentos y mantener coherencia entre las principales funcionalidades.
+### 4. Contrastación final de los Hypothesis Statements
 
-Desde la perspectiva técnica, se estableció una arquitectura basada en **Angular y TypeScript** para la aplicación web, **Java y Spring Boot** para la API, y **PostgreSQL** para la persistencia de datos. El dominio se organizó en siete *bounded contexts*: Training, Sleep, Wellness, Physiology, Reports, Community e IAM. Los diagramas de arquitectura, clases y base de datos proporcionan una referencia para continuar la implementación de manera modular.
+La tabla contrasta cada uno de los siete Hypothesis Statements de la sección 1.2.2.3 con la evidencia disponible. Como se estableció en esa sección, los umbrales no se ajustan a posteriori. Una hipótesis cuyo umbral requiere el piloto de cuatro semanas se declara **no medida**, aunque existan señales cualitativas.
 
-En el **Sprint 1**, el equipo avanzó en la implementación de la **Landing Page responsive** de PulsePower, orientada a presentar la propuesta de valor, los beneficios y las principales funcionalidades del producto. Asimismo, se establecieron herramientas y convenciones de trabajo colaborativo para gestionar el código fuente y organizar los siguientes incrementos del sistema.
+| Hipótesis | Umbral definido | Evidencia obtenida | Resultado |
+| :--- | :--- | :--- | :--- |
+| **H1 – Sincronización de la pulsera** | ≥ 70 % sincroniza al menos 5 de 7 días durante cuatro semanas | Las sesiones usaron registros manuales; la sincronización con AIoTI existe en el API, pero no formó parte de las tareas. La inspección detectó la falta de retroalimentación al sincronizar (problema #11). | **No medida.** Pendiente del piloto. |
+| **H2 – Registro de perfil y objetivos** | > 90 % completa su perfil en la primera sesión | 6 de 6 participantes completaron el registro con selección de enfoque en su primera sesión. 1 de 6 eligió un enfoque equivocado y perdió acceso a la sección de entrenamiento (problema #1). | **Respaldada con observación** (6/6). Requiere corregir la explicación del enfoque. |
+| **H3 – Panel de indicadores** | Consulta antes de las 11:00 al menos 4 de 7 días | Frecuencia no medible en una sesión única. Señal: el panel de recuperación fue completado por 3 de 3 deportistas (4.7/5), pero E1 y E6 reportaron exceso de texto (problema #5). | **No medida.** Señal favorable de facilidad de uso. |
+| **H4 – Recomendaciones personalizadas** | ≥ 60 % de recomendaciones calificadas como útiles | No se calificaron recomendaciones durante las sesiones. E2 pidió información de recuperación más detallada mediante el asistente de IA. | **No medida.** |
+| **H5 – Avisos configurables** | Apertura > 40 % y < 10 % desactiva las alertas | Los avisos no formaron parte de las tareas. E5 solicitó espontáneamente recordatorios con un resumen diario del sueño. | **No medida.** Señal de demanda. |
+| **H6 – Historial y reportes** | Al menos 2 consultas de reportes al mes | 5 de 6 participantes generaron el reporte o consultaron el resumen semanal; E2 no lo logró por historial insuficiente. E4 pidió reportes automáticos por correo y E5, detalle por día. | **No medida** en frecuencia. Valor percibido respaldado; requiere mejoras. |
+| **H7 – Suscripción Pro** | ≥ 25 % elige Pro y lo mantiene el segundo mes | No hubo periodo de prueba ni conversión. E1 y E6 consideraron accesible el precio; E2 está dispuesto a pagar, pero propuso un plan intermedio; E4 pidió un periodo de prueba. | **No medida.** Señales mixtas sobre la disposición de pago. |
 
-En conjunto, estos avances permiten concluir que **PulsePower** cuenta con una propuesta de producto y una base de diseño y arquitectura definidas. La validación de sus beneficios fisiológicos, la personalización efectiva de las recomendaciones y la integración completa de los servicios permanecen como objetivos de las siguientes etapas.
+En síntesis, la validación respalda el problema y el valor de la propuesta integrada (H2 y la percepción favorable de las funcionalidades de H3 y H6). Las hipótesis de comportamiento sostenido (H1, H3 a H7) requieren el piloto de cuatro semanas definido en la sección 1.2.2.3.
 
-En el **Sprint 3**, el equipo implementó la primera versión del **RESTful API** de PulsePower en Java 27 con Spring Boot 4.1.2, con persistencia en PostgreSQL. Se integró además un asistente de inteligencia artificial (Gemini) que interpreta los registros de sueño, entrenamiento y bienestar del usuario y genera rutinas de entrenamiento personalizadas. Se desarrollaron los siete bounded contexts del backend —IAM, Training, Sleep, Wellness, Community, Physiology y Reports—, se documentó el contrato de cada servicio con OpenAPI, se desplegó el API en Render mediante Docker y se conectó la Web Application al backend real. La Landing Page también se actualizó para redirigir a los visitantes al registro e inicio de sesión de la Web Application. Los datos que el usuario registra en la aplicación ahora persisten en la base de datos en lugar de guardarse únicamente en el navegador.
+### 5. Lecciones del proceso
 
-Las entrevistas de validación del Sprint 3 (sección 5.3) mostraron que los indicadores de recuperación y bienestar resultan comprensibles para los usuarios sin conocimiento técnico previo, que el flujo de registro y registro de datos es intuitivo, y que la principal área de mejora es la retroalimentación visual durante la sincronización con la pulsera y la claridad de los términos fisiológicos (HRV, frecuencia cardíaca en reposo).
-
-La evaluación heurística (sección 5.3.3) identificó cinco problemas de usabilidad, dos de severidad mayor (cancelación de suscripción sin confirmación; ausencia de retroalimentación durante la sincronización) y tres de severidad menor o cosmética, que el equipo priorizará en el siguiente sprint.
-
-### 4. Cierre del ciclo con el Sprint 4: validación con usuarios reales
-
-En el **Sprint 4** —último sprint del ciclo de vida del proyecto— el equipo ejecutó seis entrevistas de validación con usuarios reales de ambos segmentos sobre la **Web Application desplegada y conectada al RESTful API** (tres del segmento Deportistas y tres del segmento Wellness Seekers), consolidadas en un único video publicado en Microsoft Stream. Adicionalmente, se incorporaron ajustes finales a la Landing Page: video del equipo embebido en la sección Overview, CTA de registro habilitado desde la sección de planes e idioma por defecto en inglés.
-
-Los participantes completaron los flujos principales —registro e inicio de sesión, registro de entrenamiento y sueño, check-in de bienestar, creación de hábitos, consulta del panel de recuperación y generación de reporte semanal— directamente sobre la aplicación desplegada, de modo que sus datos quedaron persistidos en la base de datos PostgreSQL del backend. Los detalles por participante, el resumen individual de cada sesión y la tabla de valoraciones de 1 a 5 por tarea se presentan en la sección 5.3.2. La facilidad de uso promedio fue **4.3/5 para el segmento Deportistas** y **4.6/5 para el segmento Wellness Seekers**.
-
-### 5. Contrastación final de los Hypothesis Statements
-
-Con la evidencia recolectada en las entrevistas del Sprint 4 se contrastaron los tres Hypothesis Statements planteados al inicio del proyecto:
-
-- **Hipótesis de comprensión fisiológica:** respaldada parcialmente. Los participantes interpretaron correctamente los indicadores de recuperación y bienestar presentados en el panel principal y en los resúmenes semanales. Sin embargo, los términos técnicos (HRV, frecuencia cardíaca en reposo) requieren una explicación en pantalla para usuarios sin conocimiento previo, hallazgo ya reportado en la evaluación heurística del Sprint 3.
-- **Hipótesis de personalización:** respaldada. Tanto los Deportistas como los Wellness Seekers destacaron que la plataforma ofrezca secciones diferenciadas según el enfoque elegido en el registro. No obstante, surge un riesgo detectado por un participante: la elección errónea del enfoque al registrarse oculta funcionalidades (por ejemplo, la sección de entrenamiento) sin que el usuario pueda darse cuenta fácilmente del impacto de su elección.
-- **Hipótesis de integración y seguimiento:** respaldada parcialmente. Los participantes valoraron positivamente que la Web Application integre entrenamiento, sueño, bienestar y recuperación en un solo lugar, en contraste con aplicaciones especializadas que usan actualmente (Sleep Cycle, entre otras). La integración con pulseras de salud y aplicaciones externas sigue siendo una oportunidad abierta: fue mencionada en dos de las seis entrevistas como la pieza que faltaría para adoptar PulsePower como su herramienta principal.
-
-### 6. Problemas detectados durante la validación
-
-Las seis sesiones permitieron identificar problemas de usabilidad adicionales a los de la evaluación heurística del Sprint 3:
-
-- **Tipografía pequeña y panel principal con poca jerarquía visual** (mencionado por tres participantes), lo que dificulta la lectura y la orientación inicial del usuario.
-- **Falta de resaltado de la opción activa o del hover en el menú lateral** (una participante), que impide distinguir con claridad en qué sección del producto se encuentra.
-- **Falta de validación de rangos realistas al registrar el sueño** (un participante), que permitió guardar una noche de diecinueve horas sin advertencia.
-- **Falta de confirmación explícita al enviar formularios de registro** (dos participantes), que se traduce en una pausa percibida como "no pasa nada" mientras el servidor responde.
-- **Ausencia de un periodo de prueba antes de la suscripción** (un participante), que es la práctica habitual de aplicaciones competidoras como Sleep Cycle.
-
-Estos problemas, junto con los cinco de la evaluación heurística, se trasladan al Roadmap de la siguiente sección.
+La validación con usuarios reales evidenció problemas que no aparecían en la inspección interna. Los más relevantes fueron el efecto oculto de la elección del enfoque y la falta de límites realistas en el registro de sueño. Para un próximo ciclo, el equipo reconoce que las entrevistas de validación deben ejecutarse dentro del mismo sprint que entrega el incremento. Así queda tiempo para corregir los hallazgos de severidad 3 antes del cierre.
 
 ## Recomendaciones (Roadmap)
 
-A partir de la contrastación final de hipótesis y de los problemas identificados en las entrevistas y la evaluación heurística, se proponen las siguientes líneas de acción para continuar el desarrollo de **PulsePower** tras el cierre académico del ciclo de vida:
+A partir de la contrastación de hipótesis y de los catorce problemas de la sección 5.3.3, se proponen las siguientes líneas de acción para continuar el desarrollo de **PulsePower** tras el cierre académico del ciclo de vida:
 
-**Prioridad alta (resuelve hallazgos de severidad mayor):**
+**Prioridad alta (hallazgos de severidad 3):**
 
-- **Confirmación de acciones irreversibles:** añadir un diálogo de confirmación en la cancelación de la suscripción Pro, indicando la fecha de fin del periodo activo (hallazgo heurístico #3, severidad 3).
-- **Retroalimentación durante operaciones asíncronas:** mostrar un indicador de progreso durante la sincronización con la pulsera y un mensaje de error específico si falla (hallazgo heurístico #5, severidad 3); aplicar el mismo criterio al envío de formularios de registro.
-- **Prevención de errores de registro realista:** validar rangos (por ejemplo, duración de la noche de sueño) antes de persistir el registro en la base de datos.
+- **Explicar el enfoque en el registro y permitir cambiarlo** desde Configuración (problema #1).
+- **Validar duraciones realistas del sueño** en la Web Application y en el backend, con confirmación cuando superen 14 horas (problema #2).
+- **Confirmar la cancelación de la suscripción Pro** indicando la fecha de fin del periodo activo (problema #10).
+- **Mostrar retroalimentación durante operaciones asíncronas**, tanto en la sincronización con la pulsera como en el envío de formularios (problemas #11 y #7).
 
-**Prioridad media (mejora la comprensión y adopción):**
+**Prioridad media (comprensión y adopción):**
 
-- **Tipografía y jerarquía visual del panel principal:** aumentar el tamaño base de la tipografía, equilibrar el texto con elementos visuales e introducir un sistema de spacing más generoso.
-- **Glosario contextual de términos fisiológicos:** incorporar tooltips o un enlace a un glosario breve junto a cada indicador técnico (HRV, frecuencia cardíaca en reposo).
-- **Resaltado del estado del menú lateral:** marcar la opción activa y el hover en la navegación lateral de la Web Application.
-- **Periodo de prueba antes de la suscripción:** ofrecer un periodo acotado sin pago para evaluar la plataforma completa, alineado con la práctica habitual del mercado.
+- **Tipografía y jerarquía visual del panel principal:** tamaño base de 16 px, menos texto y tres indicadores visuales (problemas #4 y #5).
+- **Resaltar la opción activa del menú lateral** (problema #6).
+- **Glosario contextual** para HRV y frecuencia cardíaca en reposo (problema #12).
+- **Requisitos de la contraseña visibles** (problema #13) e indicador del origen de los datos (problema #14).
+- **Informar el historial mínimo del reporte** antes de generarlo (problema #3) y detallar el resumen semanal por día (problema #9).
+- **Periodo de prueba y evaluación de un plan intermedio** antes de medir la conversión de H7.
 
 **Prioridad baja (expansión del producto):**
 
-- **Reportes automáticos recurrentes:** generar y enviar automáticamente los reportes semanales por correo, en lugar de depender de la exportación manual en PDF.
-- **Integración de datos fisiológicos con servicios externos:** definir y probar el contrato con AIoTI u otras plataformas de salud, considerando autorización, sincronización, calidad de los datos y prevención de registros duplicados.
-- **Aplicación móvil nativa:** evaluar una versión móvil publicada en Google Play y App Store para ampliar el alcance más allá de la Web Application responsive.
+- **Piloto de cuatro semanas** para medir H1 a H7 y el criterio de éxito del Problem Statement con sus umbrales originales.
+- **Reportes automáticos recurrentes** enviados por correo y **recordatorios con resumen diario del sueño**.
+- **Integración con servicios externos de salud** (Apple Health, Google Fit; US22 y US23).
+- **Aplicación móvil nativa** publicada en Google Play y App Store.
 
-- # Bibliografía
+# Bibliografía
 <ul>
   <li>
     Brown, S. (2020). <em>The C4 model for visualising software architecture</em>. C4 Model. Recuperado de <a href="https://c4model.com/">https://c4model.com/</a>
@@ -199,6 +197,9 @@ A partir de la contrastación final de hipótesis y de los problemas identificad
     Connect2Group. (s.f.). <em>Using PlantUML for diagrams</em>. Recuperado de <a href="https://connect2grp.medium.com/using-plantuml-for-creating-clear-and-concisediagrams-2fc621529560">https://connect2grp.medium.com/using-plantuml-for-creating-clear-and-concisediagrams-2fc621529560</a>
   </li>
 
+  <li>
+    Nielsen, J. (2024). <em>10 Usability Heuristics for User Interface Design</em>. Nielsen Norman Group. Recuperado de <a href="https://www.nngroup.com/articles/ten-usability-heuristics/">https://www.nngroup.com/articles/ten-usability-heuristics/</a>
+  </li>
   <li>
     Driessen, V. (2010). <em>A successful Git branching model</em>. Recuperado de <a href="https://nvie.com/posts/a-successful-git-branching-model/">https://nvie.com/posts/a-successful-git-branching-model/</a>
   </li>

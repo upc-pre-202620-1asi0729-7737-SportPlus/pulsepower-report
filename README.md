@@ -32,4 +32,3 @@ Este repositorio incluye el informe integral del trabajo final, abarcando la inv
 | Carbajal Santivañez, Sebastian Aaron | U202111461 |
 | Martin Farro, Alexis Sebastian       | U202515871 |
 | Viza Quispe, Marlon Packard          | U202322849 |
-| Osorio Ramirez, Eduardo Jesus        | U202421631 |

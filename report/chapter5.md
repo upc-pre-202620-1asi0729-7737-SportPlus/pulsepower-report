@@ -817,9 +817,10 @@ La colaboración del Sprint 3 se evidencia con las estadísticas de GitHub de lo
 
 Las entrevistas de validación se realizaron el 28 y el 29 de noviembre de 2026 con cinco participantes: dos del segmento Deportistas y tres del segmento Wellness Seeker. Cada participante interactuó con la Landing Page (https://pulsepower-website.onrender.com) y con la Web Application desplegada (https://pulsepower-webapp.vercel.app/sign-in) conectada al RESTful API, realizando las tareas asignadas a su segmento sin que el entrevistador guiara los clics. Las sesiones se grabaron con el consentimiento de cada participante y se consolidaron en un único video.
 
-**Video de las entrevistas de validación (Microsoft Stream):** [upc-pre-202620-1asi0729-7737-sportplus-validation-sprint-3](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle)
+**Video de las entrevistas de validación (Microsoft Stream):** [upc-pre-202620-1asi0729-7737-sportplus-validation-sprint-4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle)
 
 **Primer Segmento Objetivo - Usuarios con rutinas de entrenamiento o alta exigencia física (Deportistas)**
+
 | Campo | Entrevista 1 | Entrevista 2 |
 |---|---|---|
 | **Captura** | <img src="../assets/images/validacion1.png" alt="Entrevista a Ysabel Santivañez"><br/> | <img src="../assets/images/validacion2.png" alt="Entrevista a Enrique Escobar"><br/> |

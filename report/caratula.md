@@ -74,28 +74,6 @@ Proyecto: **PulsePower**
 | AV2 | 4.0.0 | 14/11/2026 | SportPlus    | **Capítulo V – Sprint 3:** Sprint Planning 3, Aspect Leaders and Collaborators, Sprint Backlog 3 con 13 tareas técnicas, Development Evidence (44 commits del backend), Execution Evidence, Services Documentation (tabla completa de endpoints OpenAPI), Software Deployment Evidence y Team Collaboration Insights. **Backend:** primera versión del RESTful API en Java 27 con Spring Boot 4.1.2, con los siete bounded contexts (IAM, Training, Sleep, Wellness, Community, Physiology y Reports) desplegados en Render mediante Docker y con persistencia en PostgreSQL. Asistente de IA (`POST /api/v1/assistant/messages`) y generación de rutinas con Gemini (`POST /api/v1/assistant/routines`). **Web Application:** conectada al RESTful API real con `authInterceptor` y `environment.ts` actualizado; sección de asistente y generador de rutinas. **Landing Page:** botones "Log In" y "Sign Up" apuntan a la Web Application desplegada. **5.3 Validation Interviews:** diseño de entrevistas para ambos segmentos y evaluación heurística con cinco hallazgos. **5.4 y 5.5:** Video About-the-Product (https://youtu.be/PeENrbJvSIY) y Video About-the-Team (https://lix.li/Zwgxei). **Anexos:** enlaces de despliegue actualizados y video de exposición AV2 (https://lix.li/YjmIXF). |
 | TB2 | 5.0.0 | 29/11/2026 | SportPlus    | **Cierre del ciclo de vida del proyecto.** **Capítulo V – Sprint 4 (5.2.4):** Sprint Planning 4, Aspect Leaders and Collaborators, Sprint Backlog 4 con siete work-items (US15, US36, US45 y tareas de validación T55–T58), Development Evidence (tres commits en `pulsepower-website` y cierre documental en `pulsepower-report`), Execution Evidence, Services Documentation (sin cambios respecto al Sprint 3), Software Deployment Evidence (Landing Page redesplegada con video del equipo y CTA de registro) y Team Collaboration Insights. **5.3.2 Registro de Entrevistas:** seis sesiones de validación con usuarios reales de ambos segmentos (tres Deportistas y tres Wellness Seekers), video consolidado en Microsoft Stream y tabla de valoraciones. **Collaboration Insights:** nuevas secciones AV2 y TB2. **Student Outcome:** nuevas filas AV2 y TB2 con acciones realizadas por cada integrante. **Conclusiones:** cierre con contrastación final de hipótesis a partir de la validación y Roadmap priorizado de mejoras. **Anexos:** enlaces al video de validación (Sprint 4) y al video de exposición TB2. |
 
-## Atención de observaciones de la AV1
-
-La siguiente tabla resume cómo se atendió cada observación del reporte de evaluación de la AV1 y en qué sección del informe se puede comprobar.
-
-| Observación de la AV1 | Qué se cambió | Dónde se comprueba |
-|:-|:-|:-|
-| Historia US-00 sin correspondencia | Se eliminó. El Product Backlog solo usa US01–US47 y TS01–TS04, y ninguna tabla menciona US-00. | 3.1, 3.3, 5.2.1.3 y 5.2.2.3 |
-| Historias técnicas mal clasificadas | Se separaron cuatro Technical Stories (TS01–TS04) con el rol Developer, vinculadas a sus Epics y a tareas del Sprint Backlog: TS04 a T01 y T11 (Sprint 1); TS01, TS02 y TS03 a T30 y T31 (Sprint 2, pendientes). | 3.1, 3.3, 5.2.1.3 y 5.2.2.3 |
-| Falta de reglas claras en el modelo | Cada bounded context documenta sus aggregates, commands, events y policies. Se añadió el proceso central de evaluación de recuperación con ocho reglas de decisión y un caso concreto: sesión intensa, 5 horas de sueño y estrés 6 dan un nivel de 35, que genera la orientación de descansar y una alerta de sobrecarga. | 4.6.1 y 4.7.1 |
-| Desajuste del selector de idioma | La Landing Page tiene un selector ES/EN que traduce todas sus secciones (US45, T08). La Web Application usa los catálogos `es.json` y `en.json` en toda la interfaz (US47, T25), con el selector EN/ES en la barra superior. | 5.2.1.3, 5.2.1.5, 5.2.2.3 y 5.2.2.5 |
-| Fechas y nombres ajenos al proyecto | Se corrigieron la descripción de la Landing Page que no correspondía al sitio real, la mención "Landing Page de SportPlus", los nombres de integrantes sin tildes, el código de alumno de Osorio Ramírez y el rango de edad del Segmento 2 (20 a 55 años). Los commits registrados como "catch-up-platform" se atribuyen a su autor real (@V8Z5). | Carátula, 1.1.2, 1.3, 5.2.1.4, 5.2.1.5 y 5.2.2.4 |
-| Escasa trazabilidad entre artefactos | Se enlazan Business Goals con User Stories (3.2), User Stories con vistas (4.2.3), User Stories con tareas (5.2.1.3 y 5.2.2.3) y tareas con pantallas y origen de datos (5.2.2.5). Abajo se trazan tres necesidades completas. | 3.2, 4.2.3, 5.2.1.3, 5.2.2.3 y 5.2.2.5 |
-| Evidencia desigual de participación | La LACX del Sprint 2 refleja los aportes reales, la tabla de commits por integrante y la columna de autor del Sprint 1 muestran la contribución verificable en GitHub, y el informe declara que un integrante no registró aportes. | Carátula (Collaboration Insights y Student Outcome), 5.2.1.4, 5.2.2.1, 5.2.2.2 y 5.2.2.4 |
-
-**Trazabilidad de tres necesidades hasta su pantalla**
-
-| Necesidad (Capítulo II) | User Story | Vista (4.2.3) | Tarea | Pantalla implementada |
-|:-|:-|:-|:-|:-|
-| El Deportista no sabe si está recuperado antes de entrenar | US01 Ver mi nivel de recuperación actual | Dashboard y Recovery Page | T16 Recovery page (Done) | Panel principal y página de recuperación de la Web Application |
-| El Wellness Seeker no sabe si realmente descansó | US02 Ver resumen de sueño al despertar | Sleep Page | T20 Sleep records (Done) | Pantalla de Sueño de la Web Application |
-| El Visitante necesita decidir qué plan le conviene | US36 Comparar los planes Basic y Pro | Landing Page | T09 Maquetar sección "Planes" (Done) | Sección Planes de la Landing Page |
-
 
 # Project Report Collaboration Insights
 

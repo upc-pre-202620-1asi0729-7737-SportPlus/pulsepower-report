@@ -813,6 +813,64 @@ La colaboración del Sprint 3 se evidencia con las estadísticas de GitHub de lo
 
 **Registro.** Por cada entrevista se anotan: tiempo empleado por tarea, errores, comentarios textuales relevantes y las valoraciones numéricas.
 
+### 5.3.2. Registro de Entrevistas
+
+Las entrevistas de validación se realizaron el 28 y el 29 de noviembre de 2026 con cinco participantes: dos del segmento Deportistas y tres del segmento Wellness Seeker. Cada participante interactuó con la Landing Page (https://pulsepower-website.onrender.com) y con la Web Application desplegada (https://pulsepower-webapp.vercel.app/sign-in) conectada al RESTful API, realizando las tareas asignadas a su segmento sin que el entrevistador guiara los clics. Las sesiones se grabaron con el consentimiento de cada participante y se consolidaron en un único video.
+
+**Video de las entrevistas de validación (Microsoft Stream):** [upc-pre-202620-1asi0729-7737-sportplus-validation-sprint-3](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle)
+
+**Primer Segmento Objetivo - Usuarios con rutinas de entrenamiento o alta exigencia física (Deportistas)**
+| Campo | Entrevista 1 | Entrevista 2 |
+|---|---|---|
+| **Captura** | <img src="../assets/images/validacion1.png" alt="Entrevista a Ysabel Santivañez"><br/> | <img src="../assets/images/validacion2.png" alt="Entrevista a Enrique Escobar"><br/> |
+| **Nombre** | Ysabel Santivañez | Enrique Escobar |
+| **Edad** | 43 años | 35 años |
+| **Distrito** | San Miguel | San Isidro |
+| **Timing en el video** | 00:00 - 07:06 (07:06 minutos) | 07:06 - 13:00 (05:54 minutos) |
+| **Enlace (inicio)** | [Ver entrevista 1 (desde 00:00)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle) | [Ver entrevista 2 (desde 07:06)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle) |
+
+**Resumen – Ysabel Santivañez**
+
+Ysabel Santivañez, de 43 años, asiste al gimnasio tres veces por semana y realiza rutinas de fuerza para fortalecer sus articulaciones. Ingresó desde la Landing Page y le pareció interesante y completa la propuesta, así como el precio accesible de las membresías. Completó el registro e inicio de sesión seleccionando el enfoque de deportista, registró su sesión de entrenamiento y su noche de sueño, consultó la guía de recuperación y generó el reporte semanal. Valoró especialmente que la plataforma no se enfoque solo en el entrenamiento, sino también en la salud mental. Coincidió en que la tipografía es pequeña y en que el panel principal presenta mucho texto, y sugirió que el menú lateral resalte la opción sobre la que se encuentra el puntero o que está seleccionada, ya que no se distingue con claridad. Valoró la facilidad de uso con un promedio de 4.0/5, con 4 en todas las tareas.
+
+**Resumen – Enrique Escobar**
+
+Enrique Escobar, de 35 años, entrena entre tres y cuatro veces por semana, combinando cardio con rutinas de pesas enfocadas principalmente en el tren superior. Ingresó desde la Landing Page y completó el registro e inicio de sesión. Al registrarse seleccionó por error el enfoque "Wellness Seeker" en lugar de "Athlete", por lo que la aplicación no le mostró la sección de entrenamiento: no era evidente que el enfoque elegido determina las secciones disponibles, y no pudo registrar su sesión de entrenamiento. Con ese enfoque registró su sueño, consultó la sección de recuperación e intentó generar el reporte semanal: le gustó que exista una sección dedicada a mostrar cómo le fue durante la semana, aunque el PDF no se generó porque el reporte requiere más registros de los que tenía. Calificó la plataforma como amigable e intuitiva y valoró que sea sencilla y tenga "lo justo y necesario", a diferencia de otras aplicaciones con demasiadas funciones que no termina usando. Sugirió que la sección de recuperación brinde información más detallada, apoyándose en el asistente de inteligencia artificial. No tiene inconveniente en pagar una suscripción, pero propuso un plan intermedio entre el básico y el premium. Valoró con 5/5 todas las tareas que realizó.
+
+
+**Segundo Segmento Objetivo - Personas que buscan mejorar su bienestar general y su calidad de sueño (Wellness Seeker)**
+
+| Campo | Entrevista 3 | Entrevista 4 | Entrevista 5 |
+|---|---|---|---|
+| **Captura** | <img src="../assets/images/validacion4.png" alt="Entrevista a César Santivañez"><br/> | <img src="../assets/images/validacion5.png" alt="Entrevista a Emma Solis"><br/> | <img src="../assets/images/validacion6.png" alt="Entrevista a Alonso Risco"><br/> |
+| **Nombre** | César Santivañez | Emma Solis | Alonso Risco |
+| **Edad** | 44 años | 75 años | 22 años |
+| **Distrito** | San Isidro | San Miguel | Magdalena del Mar |
+| **Timing en el video** | 13:00 - 18:52 (05:52 minutos) | 18:52 - 25:04 (06:12 minutos) | 25:04 - 31:49 (06:45 minutos) |
+| **Enlace (inicio)** | [Ver entrevista 3 (desde 13:00)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle) | [Ver entrevista 4 (desde 18:52)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle) | [Ver entrevista 5 (desde 25:04)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle) |
+
+**Resumen – César Santivañez**
+
+César Santivañez, de 44 años, es subgerente en una empresa de consumo masivo, busca mejorar la calidad de su sueño y utiliza actualmente la aplicación Sleep Cycle para monitorear su descanso. Ingresó desde la Landing Page y recorrió sus secciones. Completó el registro e inicio de sesión, aunque tuvo que esperar a que el servidor respondiera. Registró su noche de sueño, completó el check-in diario de bienestar, creó un hábito y consultó el resumen semanal. Calificó la plataforma como intuitiva y completa, y destacó que integre en un solo lugar funciones que en otras aplicaciones vienen por separado, cada una enfocada en un solo aspecto. Al compararla con Sleep Cycle, señaló como principal carencia la ausencia de una aplicación móvil disponible en Google Play y App Store. También le sorprendió que el acceso sea únicamente por suscripción y sugirió ofrecer un periodo de prueba para conocer la plataforma completa antes de pagar. Además, propuso que los reportes no dependan solo de la exportación manual en PDF, sino que el sistema los genere automáticamente y los envíe por correo cada cierto tiempo, como lo hace Sleep Cycle, e idealmente con sincronización con servicios externos de salud. Valoró la facilidad de uso con un promedio de 4.6/5.
+
+**Resumen – Emma Solis**
+
+Emma Solis, de 75 años, busca mejorar su descanso y está acostumbrada a usar las aplicaciones de sus clínicas, en las que a menudo encuentra botones pequeños. Ingresó desde la Landing Page y comentó que la página le resultó más fácil de visualizar y de recorrer que esas aplicaciones. Al registrarse notó una demora al enviar el formulario, pero consideró el registro mucho más sencillo que el de las plataformas de clínicas, que le piden teléfono, DNI y verificaciones por celular y correo: valoró que el proceso vaya directo al objetivo que ella busca, dormir mejor. Registró su noche de sueño y completó el check-in diario de bienestar sin dificultad, y calificó la interfaz en general como amigable. En la tarea de crear un hábito interpretó al inicio la consigna como sus hábitos personales y no como la función de la aplicación; le tomó un tiempo encontrar la opción, pero logró crear su hábito. Al consultar el resumen semanal de sueño pidió que sea más específico por día: que indique en qué días durmió menos y en cuál durmió mejor. Valoró la facilidad de uso con un promedio de 4.8/5 y sugirió recibir recordatorios que le comenten cómo durmió cada día (por ejemplo, "has dormido mejor el martes").
+
+**Resumen – Alonso Risco**
+
+Alonso Risco, de 22 años, busca llevar un estilo de vida más saludable, dormir ocho horas completas y hacer seguimiento de la calidad de su sueño. Ingresó desde la Landing Page y le pareció interesante y completo el enfoque de la propuesta; destacó que los planes de membresía tengan un precio módico, a diferencia de otras aplicaciones con un muro de pago completo. Completó el registro e inicio de sesión sin dificultad. Al registrar su sueño se confundió con el formato de 24 horas y la aplicación guardó una noche de 19 horas sin advertirle que la duración no era realista. Completó el check-in diario de bienestar, creó un hábito y consultó el resumen semanal. Comentó que la tipografía de la plataforma le resultó pequeña y que el panel principal muestra mucho texto y poca interacción visual (imágenes o animaciones), lo que hizo que por momentos se perdiera al navegar. Valoró que la plataforma cubra lo que busca y sugirió aumentar el tamaño de la tipografía y hacer el panel principal más visual e intuitivo. Valoró la facilidad de uso con un promedio de 4.6/5.
+
+**Resumen de valoraciones (1 = muy difícil, 5 = muy fácil)**
+
+| Tarea | E1 | E2 | Promedio Deportistas | Tarea | E3 | E4 | E5 | Promedio Wellness |
+|---|:-:|:-:|:-:|---|:-:|:-:|:-:|:-:|
+| Registro e inicio de sesión | 4 | 5 | 4.5 | Registro e inicio de sesión | 5 | 4 | 5 | 4.7 |
+| Registrar entrenamiento | 4 | — | 4.0 | Registrar sueño | 5 | 5 | 5 | 5.0 |
+| Registrar sueño | 4 | 5 | 4.5 | Check-in de bienestar | 5 | 5 | 5 | 5.0 |
+| Panel de recuperación | 4 | 5 | 4.5 | Crear y registrar hábito | 4 | 5 | 4 | 4.3 |
+| Reporte semanal | 4 | 5 | 4.5 | Resumen semanal | 4 | 5 | 4 | 4.3 |
+
 ### 5.3.3. Evaluaciones según heurísticas
 
 Se aplicará una evaluación heurística a la Web Application integrada usando las diez heurísticas de usabilidad de Jakob Nielsen. Cada hallazgo se registra con la tarea en que apareció, la heurística incumplida, su severidad (0 = no es problema, 1 = cosmético, 2 = menor, 3 = mayor, 4 = catastrófico) y la recomendación.

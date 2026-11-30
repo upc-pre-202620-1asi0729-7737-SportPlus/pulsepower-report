@@ -2,7 +2,7 @@
 
 <img src="../assets/images/upc-logo.png" alt="UPC Logo" width="150px">  
 
-**Universidad Peruana de Ciencias Aplicadas**
+Universidad Peruana de Ciencias Aplicadas
 
 Carrera de Ingeniería de Software
 
@@ -20,9 +20,13 @@ Docente
 
 **Robles Fernández, Ivan**
 
-Equipo: **SportPlus**
+Equipo
 
-Proyecto: **PulsePower**
+**SportPlus**
+
+Proyecto
+
+**PulsePower**
 
 **Integrantes**
 

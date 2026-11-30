@@ -880,6 +880,7 @@ Al cierre del Sprint 4, las tres piezas de PulsePower permanecen desplegadas y e
 
 La colaboración del Sprint 4 se concentró en los repositorios `pulsepower-website` y `pulsepower-report`, con el tramo activo entre el 24 y el 29 de noviembre de 2026. Sergio Evangelista coordinó las entrevistas de validación con los seis participantes, consolidó el video único en Microsoft Stream y lideró el cierre documental del informe (sección 5.2.4 Sprint 4, sección 5.3.2 Registro de Entrevistas, actualización del Registro de Versiones, Student Outcome, Collaboration Insights y Conclusiones), así como la preparación del video de exposición TB2. Marlon Viza lideró los ajustes de la Landing Page (tres commits del 29/11 en `pulsepower-website`). Alexis Martín Farro colaboró en la revisión del informe y en la organización logística de las sesiones de validación. Sebastian Carbajal y Eduardo Osorio no registran aportes propios en los repositorios durante el Sprint 4.
 
+![sprint4evidence.PNG](../assets/images/sprint4evidence.PNG)
 
 ## 5.3. Validation Interviews
 

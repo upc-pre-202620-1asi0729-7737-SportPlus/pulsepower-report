@@ -815,20 +815,20 @@ La colaboración del Sprint 3 se evidencia con las estadísticas de GitHub de lo
 
 ### 5.3.2. Registro de Entrevistas
 
-Las entrevistas de validación se realizaron el 28 y el 29 de noviembre de 2026 con cinco participantes: dos del segmento Deportistas y tres del segmento Wellness Seeker. Dentro del plazo del sprint no fue posible concretar una tercera sesión del segmento Deportistas. Cada participante interactuó con la Landing Page (https://pulsepower-website.onrender.com) y con la Web Application desplegada (https://pulsepower-webapp.vercel.app/sign-in) conectada al RESTful API, realizando las tareas asignadas a su segmento sin que el entrevistador guiara los clics. Las sesiones se grabaron con el consentimiento de cada participante y se consolidaron en un único video.
+Las entrevistas de validación se realizaron el 28 y el 29 de noviembre de 2026 con seis participantes, tres por cada segmento objetivo, siguiendo el guion de la sección 5.3.1. Cada participante interactuó con la Landing Page (https://pulsepower-website.onrender.com) y con la Web Application desplegada (https://pulsepower-webapp.vercel.app/sign-in) conectada al RESTful API, realizando las tareas asignadas a su segmento sin que el entrevistador guiara los clics. Las sesiones se grabaron con el consentimiento de cada participante y se consolidaron en un único video.
 
 **Video de las entrevistas de validación (Microsoft Stream):** [upc-pre-202620-1asi0729-7737-sportplus-validation-sprint-4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle)
 
 **Primer Segmento Objetivo - Usuarios con rutinas de entrenamiento o alta exigencia física (Deportistas)**
 
-| Campo | Entrevista 1 | Entrevista 2 |
-|---|---|---|
-| **Captura** | <img src="../assets/images/validacion1.png" alt="Entrevista a Ysabel Santivañez"><br/> | <img src="../assets/images/validacion2.png" alt="Entrevista a Enrique Escobar"><br/> |
-| **Nombre** | Ysabel Santivañez | Enrique Escobar |
-| **Edad** | 43 años | 35 años |
-| **Distrito** | San Miguel | San Isidro |
-| **Timing en el video** | 00:00 - 07:06 (07:06 minutos) | 07:06 - 13:00 (05:54 minutos) |
-| **Enlace (inicio)** | [Ver entrevista 1 (desde 00:00)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle) | [Ver entrevista 2 (desde 07:06)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle) |
+| Campo | Entrevista 1 | Entrevista 2 | Entrevista 3 |
+|---|---|---|---|
+| **Captura** | <img src="../assets/images/validacion1.png" alt="Entrevista a Ysabel Santivañez"><br/> | <img src="../assets/images/validacion2.png" alt="Entrevista a Enrique Escobar"><br/> | <img src="../assets/images/validacion3.png" alt="Entrevista a Dicxon Aguinaga"><br/> |
+| **Nombre** | Ysabel Santivañez | Enrique Escobar | Dicxon Aguinaga |
+| **Edad** | 43 años | 35 años | 42 años |
+| **Distrito** | San Miguel | San Isidro | San Miguel |
+| **Timing en el video** | 00:00 - 07:06 (07:06 minutos) | 07:06 - 13:00 (05:54 minutos) | 13:00 - 20:24 (07:24 minutos) |
+| **Enlace (inicio)** | [Ver entrevista 1 (desde 00:00)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle) | [Ver entrevista 2 (desde 07:06)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle) | [Ver entrevista 3 (desde 13:00)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle) |
 
 **Resumen – Ysabel Santivañez**
 
@@ -838,17 +838,20 @@ Ysabel Santivañez, de 43 años, asiste al gimnasio tres veces por semana y real
 
 Enrique Escobar, de 35 años, entrena entre tres y cuatro veces por semana, combinando cardio con rutinas de pesas enfocadas principalmente en el tren superior. Ingresó desde la Landing Page y completó el registro e inicio de sesión. Al registrarse seleccionó por error el enfoque "Wellness Seeker" en lugar de "Athlete", por lo que la aplicación no le mostró la sección de entrenamiento: no era evidente que el enfoque elegido determina las secciones disponibles, y no pudo registrar su sesión de entrenamiento. Con ese enfoque registró su sueño, consultó la sección de recuperación e intentó generar el reporte semanal: le gustó que exista una sección dedicada a mostrar cómo le fue durante la semana, aunque el PDF no se generó porque el reporte requiere más registros de los que tenía. Calificó la plataforma como amigable e intuitiva y valoró que sea sencilla y tenga "lo justo y necesario", a diferencia de otras aplicaciones con demasiadas funciones que no termina usando. Sugirió que la sección de recuperación brinde información más detallada, apoyándose en el asistente de inteligencia artificial. No tiene inconveniente en pagar una suscripción, pero propuso un plan intermedio entre el básico y el premium. Valoró con 5/5 todas las tareas que realizó.
 
+**Resumen – Dicxon Aguinaga**
+
+Dicxon Aguinaga, de 42 años, practica fútbol y ciclismo tres veces por semana cada uno, y artes marciales una vez por semana. Ingresó desde la Landing Page, completó el registro e inicio de sesión seleccionando el enfoque de deportista, registró su sesión de entrenamiento y su noche de sueño, consultó la guía de recuperación y generó el reporte semanal. Calificó la plataforma como "increíble", amigable y fluida, y le llamó la atención cómo cada enfoque se organiza en secciones que benefician directamente al usuario. No sugirió cambios. Valoró con 5/5 todas las tareas.
 
 **Segundo Segmento Objetivo - Personas que buscan mejorar su bienestar general y su calidad de sueño (Wellness Seeker)**
 
-| Campo | Entrevista 3 | Entrevista 4 | Entrevista 5 |
+| Campo | Entrevista 4 | Entrevista 5 | Entrevista 6 |
 |---|---|---|---|
 | **Captura** | <img src="../assets/images/validacion4.png" alt="Entrevista a César Santivañez"><br/> | <img src="../assets/images/validacion5.png" alt="Entrevista a Emma Solis"><br/> | <img src="../assets/images/validacion6.png" alt="Entrevista a Alonso Risco"><br/> |
 | **Nombre** | César Santivañez | Emma Solis | Alonso Risco |
 | **Edad** | 44 años | 75 años | 22 años |
 | **Distrito** | San Isidro | San Miguel | Magdalena del Mar |
-| **Timing en el video** | 13:00 - 18:52 (05:52 minutos) | 18:52 - 25:04 (06:12 minutos) | 25:04 - 31:49 (06:45 minutos) |
-| **Enlace (inicio)** | [Ver entrevista 3 (desde 13:00)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle) | [Ver entrevista 4 (desde 18:52)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle) | [Ver entrevista 5 (desde 25:04)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle) |
+| **Timing en el video** | 20:24 - 26:16 (05:52 minutos) | 26:16 - 32:28 (06:12 minutos) | 32:28 - 39:12 (06:44 minutos) |
+| **Enlace (inicio)** | [Ver entrevista 4 (desde 20:24)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle) | [Ver entrevista 5 (desde 26:16)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle) | [Ver entrevista 6 (desde 32:28)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle) |
 
 **Resumen – César Santivañez**
 
@@ -865,13 +868,13 @@ Alonso Risco, de 22 años, busca llevar un estilo de vida más saludable, dormir
 
 **Resumen de valoraciones (1 = muy difícil, 5 = muy fácil)**
 
-| Tarea | E1 | E2 | Promedio Deportistas | Tarea | E3 | E4 | E5 | Promedio Wellness |
-|---|:-:|:-:|:-:|---|:-:|:-:|:-:|:-:|
-| Registro e inicio de sesión | 4 | 5 | 4.5 | Registro e inicio de sesión | 5 | 4 | 5 | 4.7 |
-| Registrar entrenamiento | 4 | — | 4.0 | Registrar sueño | 5 | 5 | 5 | 5.0 |
-| Registrar sueño | 4 | 5 | 4.5 | Check-in de bienestar | 5 | 5 | 5 | 5.0 |
-| Panel de recuperación | 4 | 5 | 4.5 | Crear y registrar hábito | 4 | 5 | 4 | 4.3 |
-| Reporte semanal | 4 | 5 | 4.5 | Resumen semanal | 4 | 5 | 4 | 4.3 |
+| Tarea | E1 | E2 | E3 | Promedio Deportistas | Tarea | E4 | E5 | E6 | Promedio Wellness |
+|---|:-:|:-:|:-:|:-:|---|:-:|:-:|:-:|:-:|
+| Registro e inicio de sesión | 4 | 5 | 5 | 4.7 | Registro e inicio de sesión | 5 | 4 | 5 | 4.7 |
+| Registrar entrenamiento | 4 | — | 5 | 4.5 | Registrar sueño | 5 | 5 | 5 | 5.0 |
+| Registrar sueño | 4 | 5 | 5 | 4.7 | Check-in de bienestar | 5 | 5 | 5 | 5.0 |
+| Panel de recuperación | 4 | 5 | 5 | 4.7 | Crear y registrar hábito | 4 | 5 | 4 | 4.3 |
+| Reporte semanal | 4 | 5 | 5 | 4.7 | Resumen semanal | 4 | 5 | 4 | 4.3 |
 
 ### 5.3.3. Evaluaciones según heurísticas
 

@@ -779,6 +779,116 @@ La colaboración del Sprint 3 se evidencia con las estadísticas de GitHub de lo
 
 > **Resumen del Sprint 3.** Se completaron 12 de las 13 tareas (36 de 44 Story Points): el RESTful API en Spring Boot con los siete bounded contexts desplegado en Render, la Web Application conectada al backend real y la Landing Page con CTA hacia la Web Application. La tarea pendiente (T44) requiere integración con plataformas de salud externas. La evidencia de cada integrante y los endpoints documentados se detallan en las secciones 5.2.3.4 y 5.2.3.6.
 
+### 5.2.4 Sprint 4
+
+En esta sección se detalla la evolución del proyecto durante el Sprint 4, el último sprint del ciclo de vida. Su alcance se concentra en dos frentes: (i) la ejecución de las entrevistas de validación con usuarios reales de ambos segmentos sobre la Web Application desplegada y conectada al RESTful API, y (ii) un conjunto breve de ajustes de experiencia de usuario en la Landing Page para incorporar el video del equipo y corregir dos hallazgos detectados en las sesiones de validación.
+
+#### 5.2.4.1 Sprint Planning 4
+
+En esta sección se describen los acuerdos, antecedentes y objetivos establecidos durante la reunión de planificación del Sprint 4.
+
+| Campo | Detalle |
+|:---|:---|
+| **Sprint #** | Sprint 4 |
+| **Date** | 2026-11-24 |
+| **Time** | 18:00 |
+| **Location** | Reunión virtual |
+| **Prepared By** | Martín Farro, Alexis Sebastián |
+| **Attendees (Planning Meeting)** | Martín Farro, Alexis Sebastián <br> Viza Quispe, Marlon Packard <br> Evangelista Ygnacio, Sergio Joaquin |
+| **Sprint 3 Review Summary** | En el Sprint 3 se implementó el RESTful API en Java 27 con Spring Boot 4.1.2 para los siete bounded contexts, con persistencia en PostgreSQL. Se desplegó en Render mediante Docker y se conectó la Web Application al backend real. La Landing Page quedó conectada a la Web Application a través de los botones de inicio de sesión y registro. Se completaron 12 de 13 tareas técnicas. Quedó pendiente la integración con plataformas de salud externas (US22, US23) por depender de servicios de terceros fuera del alcance académico. |
+| **Sprint 3 Retrospective Summary** | El equipo acordó cerrar el ciclo del proyecto priorizando la validación con usuarios reales sobre nuevas funcionalidades. Los hallazgos de la evaluación heurística del Sprint 3 (sección 5.3.3) se dividieron entre los que requieren rediseño de backend (no abordables en una semana) y los que podían resolverse en la Landing Page y la Web Application desplegadas. Las observaciones recurrentes de los usuarios se consolidarían como recomendaciones del Roadmap (sección de Conclusiones). |
+| **Sprint Goal** | Our focus is on completing the PulsePower lifecycle by running validation interviews with real users from both segments and incorporating the final UX adjustments detected during those sessions. We believe it delivers evidence that the deployed product solves the problems identified in Chapter II, and closes the project with a validated version of the Landing Page, the Web Application and the RESTful API. This will be confirmed when at least five validation sessions are recorded with users from both segments, their findings are documented in section 5.3.2, and the Landing Page reflects the final UX adjustments. |
+| **Value Proposition – Visitors** | Experiencia de ingreso directa desde la sección de planes de la Landing Page hacia el registro de la Web Application y presentación del equipo mediante video embebido. |
+| **Value Proposition – Users** | Producto validado con usuarios reales de ambos segmentos, con hallazgos documentados que orientan el Roadmap posterior. |
+| **Value Proposition – Developers** | Cierre documental del ciclo de vida: evidencia de validación, inventario final de despliegues y Roadmap de mejoras priorizadas. |
+| **Sprint Completion Criteria** | Al menos seis entrevistas de validación registradas en video (tres del segmento Deportistas y tres del segmento Wellness Seekers); resúmenes individuales redactados en la sección 5.3.2; Landing Page con video del equipo embebido y con CTA desde la sección de planes hacia el registro de la Web Application; idioma por defecto de la Landing Page establecido en inglés; informe actualizado con la sección 5.2.4, Registro de Versiones, Student Outcome y Collaboration Insights al día. |
+| **User Stories incluidas en el Sprint** | US15: Iniciar registro desde la Landing Page (2 SP, reforzada desde Sprint 3) <br> US36: Comparar los planes Basic y Pro (1 SP, ajuste de CTA) <br> US45: Cambiar idioma desde la Landing Page (1 SP, cambio de default a inglés) <br> + tareas de validación y cierre documental (T52 a T58) |
+| **Sprint 4 Velocity** | 12 Story Points |
+| **Sum of Story Points** | 12 Story Points |
+
+#### 5.2.4.2 Aspect Leaders and Collaborators
+
+El Sprint 4 fue breve y se organizó por frente de trabajo en lugar de por bounded context: validación con usuarios, ajustes de la Landing Page y cierre documental del informe. El liderazgo se concentró en los integrantes con tareas activas en la semana del sprint.
+
+| **Integrante** | **GitHub Username** | **Entrevistas de validación** | **Ajustes de Landing Page** | **Cierre documental del informe** | **Video de exposición TB2** |
+| :--- | :--- | :---: | :---: | :---: | :---: |
+| Evangelista Ygnacio, Sergio Joaquin | @Sergi9017 | L | C | L | L |
+| Viza Quispe, Marlon Packard | @V8Z5 | C | L | C | C |
+| Martín Farro, Alexis Sebastián | @axismf | C | C | C | C |
+| Carbajal Santivañez, Sebastian Aaron | — | — | — | — | — |
+| Osorio Ramírez, Eduardo Jesús | — | — | — | — | — |
+
+*(L = Leader, C = Collaborator, — = sin participación en este Sprint)*
+
+#### 5.2.4.3 Sprint Backlog 4
+
+El Sprint 4 descompone las User Stories reforzadas y las tareas de cierre en siete work-items. El tablero del proyecto en Trello: (https://trello.com/invite/b/6af92dee72fc6b042349c8f1/ATTI0644eb6b6dc66aaab44c0dfb57f729dcE733B55B/pulsepower)
+
+| **Sprint #** | **Sprint 4** | | | | | |
+|:---|:---|:---|:---|:---|:---|:---|
+| **User Story** | | **Work-Item / Task** | | | | |
+| **Story Id** | **Story Title** | **Task Id** | **Task Title** | **Task Description** | **Estimation (Hours)** | **Status** |
+| US15 | Iniciar registro desde la Landing Page | T52 | Conectar botones de planes al registro de la Web App | Enlazar los CTA "Comenzar" de la sección de planes de la Landing Page al flujo de registro de la Web Application. | 2 | Done |
+| US45 | Cambiar idioma desde la Landing Page | T53 | Establecer inglés como idioma por defecto | Establecer el idioma de carga inicial de la Landing Page en inglés, manteniendo el selector ES/EN. | 1 | Done |
+| US36 | Comparar los planes Basic y Pro | T54 | Integrar video About-the-Team en la sección Overview | Embeber un preview del video About-the-Team con enlace a Microsoft Stream dentro de la sección Overview existente. | 3 | Done |
+| — | (actividad de cierre) | T55 | Realizar entrevistas de validación (Segmento Deportistas) | Ejecutar y grabar tres sesiones con usuarios del segmento Deportistas sobre la Web Application desplegada. | 6 | Done |
+| — | (actividad de cierre) | T56 | Realizar entrevistas de validación (Segmento Wellness Seekers) | Ejecutar y grabar tres sesiones con usuarios del segmento Wellness Seekers sobre la Web Application desplegada. | 6 | Done |
+| — | (actividad de cierre) | T57 | Consolidar video de entrevistas en Microsoft Stream | Editar el video único con las seis sesiones con sus timings y publicarlo en Microsoft Stream. | 2 | Done |
+| — | (actividad de cierre) | T58 | Documentar 5.3.2 Registro de Entrevistas | Redactar los resúmenes individuales, la tabla por participante y la tabla de valoraciones. | 3 | Done |
+
+#### 5.2.4.4 Development Evidence for Sprint Review
+
+El Sprint 4 concentra el desarrollo en el repositorio de la Landing Page y las actualizaciones documentales de las entrevistas de validación en el repositorio del informe. Los repositorios del RESTful API y la Web Application permanecieron estables respecto a la versión desplegada al final del Sprint 3, ya que los hallazgos de la validación se documentaron como recomendaciones del Roadmap y no se retrabajaron en el mismo sprint.
+
+**Landing Page — pulsepower-website (branch `main`)**
+
+| Repository | Branch | Commit Id | Commit Message | Committed by | Committed on |
+| :--- | :--- | :---: | :--- | :--- | :---: |
+| pulsepower-website | `main` | `b923774` | `feat(landing): add SportPlus team video preview and Stream link` | @V8Z5 | 2026-11-29 |
+| pulsepower-website | `main` | `f6347b4` | `fix(landing): move team video into existing overview section` | @V8Z5 | 2026-11-29 |
+| pulsepower-website | `main` | `9b48929` | `fix(landing): open registration from plans and default to English` | @V8Z5 | 2026-11-29 |
+
+**Informe — pulsepower-report (branch `feature/validation-interviews`, pendiente de merge a `main`)**
+
+Las actualizaciones del Capítulo V correspondientes a la documentación de las seis entrevistas de validación (sección 5.3.2) se consolidaron como trabajo del equipo durante la semana del Sprint 4; el detalle del contenido documentado se evidencia en la sección 5.3.2 de este informe.
+
+| Repository | Branch | Alcance del trabajo documental | Committed by | Committed on |
+| :--- | :--- | :--- | :--- | :---: |
+| pulsepower-report | `feature/validation-interviews` | Sección 5.3.2 Registro de Entrevistas: primera sesión documentada. | Equipo SportPlus | 2026-11-29 |
+| pulsepower-report | `feature/validation-interviews` | Sección 5.3.2: incorporación de las sesiones de los segmentos Deportistas y Wellness Seekers (Enrique Escobar, César Santivañez y Emma Solís). | Equipo SportPlus | 2026-11-29 |
+| pulsepower-report | `feature/validation-interviews` | Sección 5.3.2: cierre del registro con la sesión de Alonso Risco y enlace al video de Microsoft Stream. | Equipo SportPlus | 2026-11-29 |
+| pulsepower-report | `feature/validation-interviews` | Sección 5.3.2: incorporación de la sesión de Ysabel Santivañez y actualización de timings del video. | Equipo SportPlus | 2026-11-29 |
+| pulsepower-report | `feature/validation-interviews` | Nomenclatura del video de validación alineada con el Sprint 4. | Equipo SportPlus | 2026-11-29 |
+
+#### 5.2.4.5 Execution Evidence for Sprint Review
+
+Durante el Sprint 4 la Web Application y el RESTful API ejecutaron en producción las operaciones registradas por los seis participantes de las entrevistas de validación (registro, inicio de sesión, registro de entrenamiento y de sueño, check-in de bienestar, creación de hábitos, consulta del panel de recuperación y generación del reporte semanal). Los datos de cada sesión quedaron persistidos en la base de datos PostgreSQL del backend; ninguna sesión requirió intervención manual del equipo. La Landing Page, por su parte, incorporó dos cambios visibles: el video About-the-Team embebido en la sección Overview y el flujo de registro abierto directamente desde la sección de planes.
+
+Las capturas y los resúmenes individuales de las seis entrevistas se presentan en la sección 5.3.2.
+
+#### 5.2.4.6 Services Documentation Evidence for Sprint Review
+
+El Sprint 4 no introdujo nuevos endpoints ni cambios en el contrato del RESTful API. La documentación OpenAPI/Swagger expuesta al final del Sprint 3 continúa siendo la referencia vigente para los veintisiete endpoints de los siete bounded contexts. Los hallazgos de las entrevistas que implican modificaciones en el contrato del backend (por ejemplo, confirmación explícita al cancelar la suscripción Pro, validación de horas de sueño realistas o reportes automáticos enviados por correo) quedaron registrados como recomendaciones del Roadmap en las Conclusiones del informe.
+
+**Enlace vigente de la documentación OpenAPI (perfil `dev`):** `http://localhost:8080/swagger-ui.html` tras ejecutar el backend con `SPRING_PROFILES_ACTIVE=dev`.
+
+#### 5.2.4.7 Software Deployment Evidence for Sprint Review
+
+Al cierre del Sprint 4, las tres piezas de PulsePower permanecen desplegadas y en operación.
+
+| Producto | Proveedor | Despliegue | Estado | URL pública |
+| :--- | :--- | :--- | :--- | :--- |
+| Landing Page | Render (Static Site) | Build de `main` tras `b923774`, `f6347b4` y `9b48929` del Sprint 4. | Desplegada con video del equipo embebido y CTA actualizado hacia la Web Application. | https://pulsepower-website.onrender.com |
+| Web Application | Vercel | Sin cambios respecto al Sprint 3. | Desplegada y conectada al RESTful API en producción. | https://pulsepower-webapp.vercel.app/sign-in |
+| RESTful Web Services | Render (contenedor Docker) | Sin cambios respecto al Sprint 3. | Desplegado. `GET /actuator/health` → `{"status":"UP"}`. | https://pulsepower-backend.onrender.com/api/v1 |
+| Base de datos | PostgreSQL (Render managed DB) | Sin cambios respecto al Sprint 3. | Activa, con los registros de las seis sesiones de validación persistidos. | — (no se publica la cadena de conexión) |
+
+#### 5.2.4.8 Team Collaboration Insights during Sprint
+
+La colaboración del Sprint 4 se concentró en los repositorios `pulsepower-website` y `pulsepower-report`, con el tramo activo entre el 24 y el 29 de noviembre de 2026. Sergio Evangelista coordinó las entrevistas de validación con los seis participantes, consolidó el video único en Microsoft Stream y lideró el cierre documental del informe (sección 5.2.4 Sprint 4, sección 5.3.2 Registro de Entrevistas, actualización del Registro de Versiones, Student Outcome, Collaboration Insights y Conclusiones), así como la preparación del video de exposición TB2. Marlon Viza lideró los ajustes de la Landing Page (tres commits del 29/11 en `pulsepower-website`). Alexis Martín Farro colaboró en la revisión del informe y en la organización logística de las sesiones de validación. Sebastian Carbajal y Eduardo Osorio no registran aportes propios en los repositorios durante el Sprint 4.
+
+> **Resumen del Sprint 4.** Se completaron las 7 tareas planificadas (12 de 12 Story Points): seis entrevistas de validación registradas y documentadas en la sección 5.3.2, video único consolidado en Microsoft Stream, Landing Page con video del equipo embebido, CTA de registro habilitado desde la sección de planes e idioma por defecto en inglés. Los hallazgos de validación que no se abordaron dentro del sprint se trasladan al Roadmap en la sección de Conclusiones.
+
 ## 5.3. Validation Interviews
 
 ### 5.3.1. Diseño de Entrevistas
@@ -812,6 +922,69 @@ La colaboración del Sprint 3 se evidencia con las estadísticas de GitHub de lo
 9. Valoración de 1 a 5 de cada tarea.
 
 **Registro.** Por cada entrevista se anotan: tiempo empleado por tarea, errores, comentarios textuales relevantes y las valoraciones numéricas.
+
+### 5.3.2. Registro de Entrevistas
+
+Las entrevistas de validación se realizaron el 28 y el 29 de noviembre de 2026 con seis participantes, tres por cada segmento objetivo, siguiendo el guion de la sección 5.3.1. Cada participante interactuó con la Landing Page (https://pulsepower-website.onrender.com) y con la Web Application desplegada (https://pulsepower-webapp.vercel.app/sign-in) conectada al RESTful API, realizando las tareas asignadas a su segmento sin que el entrevistador guiara los clics. Las sesiones se grabaron con el consentimiento de cada participante y se consolidaron en un único video.
+
+**Video de las entrevistas de validación (Microsoft Stream):** [upc-pre-202620-1asi0729-7737-sportplus-validation-sprint-4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle)
+
+**Primer Segmento Objetivo - Usuarios con rutinas de entrenamiento o alta exigencia física (Deportistas)**
+
+| Campo | Entrevista 1 | Entrevista 2 | Entrevista 3 |
+|---|---|---|---|
+| **Captura** | <img src="../assets/images/validacion1.png" alt="Entrevista a Ysabel Santivañez"><br/> | <img src="../assets/images/validacion2.png" alt="Entrevista a Enrique Escobar"><br/> | <img src="../assets/images/validacion3.png" alt="Entrevista a Dicxon Aguinaga"><br/> |
+| **Nombre** | Ysabel Santivañez | Enrique Escobar | Dicxon Aguinaga |
+| **Edad** | 43 años | 35 años | 42 años |
+| **Distrito** | San Miguel | San Isidro | San Miguel |
+| **Timing en el video** | 00:00 - 07:06 (07:06 minutos) | 07:06 - 13:00 (05:54 minutos) | 13:00 - 20:24 (07:24 minutos) |
+| **Enlace (inicio)** | [Ver entrevista 1 (desde 00:00)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle) | [Ver entrevista 2 (desde 07:06)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle) | [Ver entrevista 3 (desde 13:00)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle) |
+
+**Resumen – Ysabel Santivañez**
+
+Ysabel Santivañez, de 43 años, asiste al gimnasio tres veces por semana y realiza rutinas de fuerza para fortalecer sus articulaciones. Ingresó desde la Landing Page y le pareció interesante y completa la propuesta, así como el precio accesible de las membresías. Completó el registro e inicio de sesión seleccionando el enfoque de deportista, registró su sesión de entrenamiento y su noche de sueño, consultó la guía de recuperación y generó el reporte semanal. Valoró especialmente que la plataforma no se enfoque solo en el entrenamiento, sino también en la salud mental. Coincidió en que la tipografía es pequeña y en que el panel principal presenta mucho texto, y sugirió que el menú lateral resalte la opción sobre la que se encuentra el puntero o que está seleccionada, ya que no se distingue con claridad. Valoró la facilidad de uso con un promedio de 4.0/5, con 4 en todas las tareas.
+
+**Resumen – Enrique Escobar**
+
+Enrique Escobar, de 35 años, entrena entre tres y cuatro veces por semana, combinando cardio con rutinas de pesas enfocadas principalmente en el tren superior. Ingresó desde la Landing Page y completó el registro e inicio de sesión. Al registrarse seleccionó por error el enfoque "Wellness Seeker" en lugar de "Athlete", por lo que la aplicación no le mostró la sección de entrenamiento: no era evidente que el enfoque elegido determina las secciones disponibles, y no pudo registrar su sesión de entrenamiento. Con ese enfoque registró su sueño, consultó la sección de recuperación e intentó generar el reporte semanal: le gustó que exista una sección dedicada a mostrar cómo le fue durante la semana, aunque el PDF no se generó porque el reporte requiere más registros de los que tenía. Calificó la plataforma como amigable e intuitiva y valoró que sea sencilla y tenga "lo justo y necesario", a diferencia de otras aplicaciones con demasiadas funciones que no termina usando. Sugirió que la sección de recuperación brinde información más detallada, apoyándose en el asistente de inteligencia artificial. No tiene inconveniente en pagar una suscripción, pero propuso un plan intermedio entre el básico y el premium. Valoró con 5/5 todas las tareas que realizó.
+
+**Resumen – Dicxon Aguinaga**
+
+Dicxon Aguinaga, de 42 años, practica fútbol y ciclismo tres veces por semana cada uno, y artes marciales una vez por semana. Ingresó desde la Landing Page, completó el registro e inicio de sesión seleccionando el enfoque de deportista, registró su sesión de entrenamiento y su noche de sueño, consultó la guía de recuperación y generó el reporte semanal. Calificó la plataforma como "increíble", amigable y fluida, y le llamó la atención cómo cada enfoque se organiza en secciones que benefician directamente al usuario. No sugirió cambios. Valoró con 5/5 todas las tareas.
+
+**Segundo Segmento Objetivo - Personas que buscan mejorar su bienestar general y su calidad de sueño (Wellness Seeker)**
+
+| Campo | Entrevista 4 | Entrevista 5 | Entrevista 6 |
+|---|---|---|---|
+| **Captura** | <img src="../assets/images/validacion4.png" alt="Entrevista a César Santivañez"><br/> | <img src="../assets/images/validacion5.png" alt="Entrevista a Emma Solis"><br/> | <img src="../assets/images/validacion6.png" alt="Entrevista a Alonso Risco"><br/> |
+| **Nombre** | César Santivañez | Emma Solis | Alonso Risco |
+| **Edad** | 44 años | 75 años | 22 años |
+| **Distrito** | San Isidro | San Miguel | Magdalena del Mar |
+| **Timing en el video** | 20:24 - 26:16 (05:52 minutos) | 26:16 - 32:28 (06:12 minutos) | 32:28 - 39:12 (06:44 minutos) |
+| **Enlace (inicio)** | [Ver entrevista 4 (desde 20:24)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle) | [Ver entrevista 5 (desde 26:16)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle) | [Ver entrevista 6 (desde 32:28)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202111461_upc_edu_pe/IQADMMk2pOeoRarXc5UwjsyTAW70XNtUGGT1K_bx_nyF-1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=68Ymle) |
+
+**Resumen – César Santivañez**
+
+César Santivañez, de 44 años, es subgerente en una empresa de consumo masivo, busca mejorar la calidad de su sueño y utiliza actualmente la aplicación Sleep Cycle para monitorear su descanso. Ingresó desde la Landing Page y recorrió sus secciones. Completó el registro e inicio de sesión, aunque tuvo que esperar a que el servidor respondiera. Registró su noche de sueño, completó el check-in diario de bienestar, creó un hábito y consultó el resumen semanal. Calificó la plataforma como intuitiva y completa, y destacó que integre en un solo lugar funciones que en otras aplicaciones vienen por separado, cada una enfocada en un solo aspecto. Al compararla con Sleep Cycle, señaló como principal carencia la ausencia de una aplicación móvil disponible en Google Play y App Store. También le sorprendió que el acceso sea únicamente por suscripción y sugirió ofrecer un periodo de prueba para conocer la plataforma completa antes de pagar. Además, propuso que los reportes no dependan solo de la exportación manual en PDF, sino que el sistema los genere automáticamente y los envíe por correo cada cierto tiempo, como lo hace Sleep Cycle, e idealmente con sincronización con servicios externos de salud. Valoró la facilidad de uso con un promedio de 4.6/5.
+
+**Resumen – Emma Solis**
+
+Emma Solis, de 75 años, busca mejorar su descanso y está acostumbrada a usar las aplicaciones de sus clínicas, en las que a menudo encuentra botones pequeños. Ingresó desde la Landing Page y comentó que la página le resultó más fácil de visualizar y de recorrer que esas aplicaciones. Al registrarse notó una demora al enviar el formulario, pero consideró el registro mucho más sencillo que el de las plataformas de clínicas, que le piden teléfono, DNI y verificaciones por celular y correo: valoró que el proceso vaya directo al objetivo que ella busca, dormir mejor. Registró su noche de sueño y completó el check-in diario de bienestar sin dificultad, y calificó la interfaz en general como amigable. En la tarea de crear un hábito interpretó al inicio la consigna como sus hábitos personales y no como la función de la aplicación; le tomó un tiempo encontrar la opción, pero logró crear su hábito. Al consultar el resumen semanal de sueño pidió que sea más específico por día: que indique en qué días durmió menos y en cuál durmió mejor. Valoró la facilidad de uso con un promedio de 4.8/5 y sugirió recibir recordatorios que le comenten cómo durmió cada día (por ejemplo, "has dormido mejor el martes").
+
+
+**Resumen – Alonso Risco**
+
+Alonso Risco, de 22 años, busca llevar un estilo de vida más saludable, dormir ocho horas completas y hacer seguimiento de la calidad de su sueño. Ingresó desde la Landing Page y le pareció interesante y completo el enfoque de la propuesta; destacó que los planes de membresía tengan un precio módico, a diferencia de otras aplicaciones con un muro de pago completo. Completó el registro e inicio de sesión sin dificultad. Al registrar su sueño se confundió con el formato de 24 horas y la aplicación guardó una noche de 19 horas sin advertirle que la duración no era realista. Completó el check-in diario de bienestar, creó un hábito y consultó el resumen semanal. Comentó que la tipografía de la plataforma le resultó pequeña y que el panel principal muestra mucho texto y poca interacción visual (imágenes o animaciones), lo que hizo que por momentos se perdiera al navegar. Valoró que la plataforma cubra lo que busca y sugirió aumentar el tamaño de la tipografía y hacer el panel principal más visual e intuitivo. Valoró la facilidad de uso con un promedio de 4.6/5.
+
+**Resumen de valoraciones (1 = muy difícil, 5 = muy fácil)**
+
+| Tarea | E1 | E2 | E3 | Promedio Deportistas | Tarea | E4 | E5 | E6 | Promedio Wellness |
+|---|:-:|:-:|:-:|:-:|---|:-:|:-:|:-:|:-:|
+| Registro e inicio de sesión | 4 | 5 | 5 | 4.7 | Registro e inicio de sesión | 5 | 4 | 5 | 4.7 |
+| Registrar entrenamiento | 4 | — | 5 | 4.5 | Registrar sueño | 5 | 5 | 5 | 5.0 |
+| Registrar sueño | 4 | 5 | 5 | 4.7 | Check-in de bienestar | 5 | 5 | 5 | 5.0 |
+| Panel de recuperación | 4 | 5 | 5 | 4.7 | Crear y registrar hábito | 4 | 5 | 4 | 4.3 |
+| Reporte semanal | 4 | 5 | 5 | 4.7 | Resumen semanal | 4 | 5 | 4 | 4.3 |
 
 ### 5.3.3. Evaluaciones según heurísticas
 
